@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FED: the list, as a page</title>
+<!-- capture_demo.py turns spy-vs-spy.md into HTML (list.html) and films this page while it scrolls. The look is GitHub's dark
+     page for a Markdown file, rebuilt by hand so nothing is fetched from outside this folder. -->
+<style>
+  @font-face { font-family: 'DM Mono'; font-weight: 500; src: url(vendor/fonts/DMMono-Medium.ttf); }
+  html { background: #0d1117; scrollbar-width: none; }
+  body { margin: 0; background: #0d1117; color: #e6edf3; font: 400 15px/1.5 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  header { position: fixed; left: 0; right: 0; top: 0; height: 44px; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 0 22px;
+    background: #010409; border-bottom: 1px solid #30363d; font: 500 13px/1 'DM Mono', monospace; color: #9198a1; }
+  header b { font-weight: 500; color: #e6edf3; }
+  header i { width: 9px; height: 9px; border-radius: 50%; background: #e0262f; box-shadow: 0 0 7px #e0262f; }
+  header em { margin-left: auto; font-style: normal; color: #d8c84a; }
+  article { width: 860px; margin: 0 auto; padding: 70px 0 400px; }
+  h1, h2, h3 { font-weight: 600; line-height: 1.25; margin: 24px 0 16px; }
+  h1 { font-size: 30px; padding-bottom: .3em; border-bottom: 1px solid #3d444db3; }
+  h2 { font-size: 22.5px; padding-bottom: .3em; border-bottom: 1px solid #3d444db3; }
+  h3 { font-size: 18.75px; }
+  p, ul, table { margin: 0 0 16px; }
+  ul { padding-left: 2em; }
+  li + li { margin-top: .25em; }
+  li > ul { margin: 0; }
+  a { color: #4493f8; text-decoration: none; }
+  hr { height: 4px; border: 0; background: #3d444d; margin: 24px 0; }
+  table { border-collapse: collapse; }
+  th, td { padding: 6px 13px; border: 1px solid #3d444d; }
+  th { font-weight: 600; }
+  tr:nth-child(2n) td { background: #151b23; }
+  [align=center] { text-align: center; }
+  [align=center] table { margin-left: auto; margin-right: auto; }
+  article > table td { border: 0; background: none !important; vertical-align: top; }
+  code { font: 85% ui-monospace, Consolas, monospace; padding: .2em .4em; background: #656c7633; border-radius: 6px; }
+  img { max-width: 100%; }
+</style>
+</head>
+<body>
+<header><i></i><span>Ringmast4r / <b>FED</b> / <b>spy-vs-spy.md</b></span><em id="where"></em></header>
+<article id="doc"></article>
+<script>addEventListener('error', e => { window.failed = e.message; }); addEventListener('unhandledrejection', e => { window.failed = String(e.reason && e.reason.stack || e.reason); });</script>
+<script type="module">
+  document.getElementById('doc').innerHTML = await (await fetch('list.html')).text();
+  await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+  const heads = [...document.querySelectorAll('h1, h2')];
+  // where a heading is on the page, so the film can stop on it
+  window.at = text => { const h = heads.find(h => h.textContent.trim().endsWith(text)); if (!h) throw new Error('no heading ' + text); return h.offsetTop - 62; };
+  window.go = y => {
+    scrollTo(0, y);
+    const seen = heads.filter(h => h.tagName === 'H2' && h.offsetTop - 70 <= y).pop();
+    document.getElementById('where').textContent = seen ? seen.textContent.trim() : '';
+  };
+  document.body.dataset.ready = '1';
+</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FED: the README tiles</title>
+<!-- One tile for each thing the repository holds, and the strip at the foot. capture_tiles.py photographs them at 2x on a
+     transparent page. Every tile is half black and half white, like the moving picture. Nothing in the windows is typed here by hand:
+       spy-vs-spy.md, cultural-centers.md   the two lists themselves; a window shows the lines from data-from on
+       stats.txt, stats.json                what tools/list_stats.py printed, handed over by capture_tiles.py
+       FED.png                              the two spies, as they are in the repository -->
+<style>
+  @font-face { font-family: 'Cinzel Decorative'; font-weight: 700; src: url(vendor/fonts/CinzelDecorative-Bold.ttf); }
+  @font-face { font-family: 'DM Mono'; font-weight: 400; src: url(vendor/fonts/DMMono-Regular.ttf); }
+  @font-face { font-family: 'DM Mono'; font-weight: 500; src: url(vendor/fonts/DMMono-Medium.ttf); }
+  :root { --accent: #85791F; --hot: #d8c84a; --red: #e0262f; --black: #0b0b0c; --white: #f4f1e9; --ink: #f4f1e9; --soft: #bdb9ab; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px; width: 1240px; background: #000; color: var(--ink); font: 400 16px/1.6 'DM Mono', monospace; display: grid; gap: 24px; }
+  .tile { position: relative; width: 1200px; height: 400px; overflow: hidden; border-radius: 26px; border: 1.5px solid rgba(181,164,54,.70);
+    background: linear-gradient(90deg, var(--black) 0 552px, var(--white) 552px 100%); }
+  .tile.flip { background: linear-gradient(90deg, var(--white) 0 648px, var(--black) 648px 100%); }
+  .tile canvas, .foot canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .text { position: absolute; left: 50px; top: 0; bottom: 0; width: 462px; display: flex; flex-direction: column; justify-content: center; z-index: 3; }
+  .flip .text { left: auto; right: 44px; }
+  .no { font-weight: 500; font-size: 14px; line-height: 1; letter-spacing: .20em; color: var(--hot); }
+  .no b { font-weight: 500; color: var(--red); padding: 0 .15em; }
+  h3 { margin: 16px 0 14px; font: 700 35px/1.10 'Cinzel Decorative', serif; letter-spacing: .01em; color: #fff; text-shadow: 0 0 26px rgba(181,164,54,.55), 0 2px 0 rgba(0,0,0,.5); }
+  p { margin: 0; color: var(--soft); font-size: 15.5px; line-height: 1.58; letter-spacing: -.012em; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .chips span { font-weight: 500; font-size: 13px; line-height: 1; padding: 8px 11px; border-radius: 7px; color: #f3ecb9; background: rgba(133,121,31,.20); border: 1px solid rgba(216,200,74,.70); white-space: nowrap; }
+  .stage { position: absolute; right: 14px; top: 0; bottom: 0; width: 626px; perspective: 1500px; perspective-origin: 50% 45%; z-index: 2; }
+  .flip .stage { right: auto; left: 14px; }
+  .win { position: absolute; border-radius: 12px; overflow: hidden; background: #0d0d0f; transform: rotateX(4deg) rotateY(-11deg);
+    box-shadow: 0 0 0 1.5px #0b0b0c, 0 0 0 5px rgba(133,121,31,.55), 0 44px 46px -20px rgba(0,0,0,.62); }
+  .flip .win { transform: rotateX(4deg) rotateY(11deg); }
+  .bar { height: 28px; display: flex; align-items: center; gap: 7px; padding: 0 12px; background: linear-gradient(180deg, #232219, #15140f); border-bottom: 1px solid rgba(216,200,74,.25); }
+  .bar i { width: 9px; height: 9px; border-radius: 50%; background: #4a4733; flex: none; }
+  .bar i:first-child { background: var(--red); box-shadow: 0 0 7px var(--red); }
+  .bar span { margin-left: 8px; font-weight: 500; font-size: 11.5px; line-height: 1; color: #d6cf9a; white-space: nowrap; }
+  pre { margin: 0; padding: 12px 14px 14px; font: 400 11.2px/1.50 'DM Mono', monospace; color: #cfcbbd; white-space: pre; overflow: hidden; }
+  pre.wrap { white-space: pre-wrap; }
+  pre b { font-weight: 500; color: #fff; }
+  pre u { text-decoration: none; color: var(--hot); }
+  pre i { font-style: normal; color: #8f8b7c; }
+  pre s { text-decoration: none; color: #7fe0a0; }
+  pre em { font-style: normal; color: #ff7a72; }
+  .win::after { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.08), transparent 32%); pointer-events: none; }
+  .foot { position: relative; width: 1200px; height: 190px; overflow: hidden; border-radius: 26px; border: 1.5px solid rgba(181,164,54,.70);
+    background: linear-gradient(90deg, var(--black) 0 836px, var(--white) 836px 100%); }
+  .foot img#cut { position: absolute; left: 56px; top: 10px; height: 170px; z-index: 2; }
+  .foot img#spies { position: absolute; right: 62px; top: 14px; height: 162px; z-index: 2; }
+  .foot div { position: absolute; left: 430px; width: 400px; top: 0; bottom: 0; z-index: 2; display: flex; flex-direction: column; justify-content: center; }
+  .foot strong { font: 700 44px/1 'Cinzel Decorative', serif; letter-spacing: .26em; color: #fff; text-shadow: 0 0 24px rgba(181,164,54,.65); white-space: nowrap; }
+  .foot small { margin-top: 17px; font-weight: 500; font-size: 12.5px; line-height: 1; letter-spacing: .13em; text-transform: uppercase; color: var(--soft); white-space: nowrap; }
+  .foot small em { font-style: normal; color: var(--red); padding: 0 .35em; }
+</style>
+</head>
+<body>
+
+<section class="tile" id="tile-spy-vs-spy">
+  <div class="text">
+    <div class="no">01 <b>//</b> spy_vs_spy</div>
+    <h3>Spy vs Spy: every service, by country</h3>
+    <p>The rolodex itself. Open a country and read its services: the name they go by, the full name, the official site where there is one, and a line on what each does.</p>
+    <div class="chips"><span data-n="spy_vs_spy.entries"> entries</span><span data-n="spy_vs_spy.countries"> countries and regions</span><span data-n="spy_vs_spy.websites"> official sites</span></div>
+  </div>
+  <div class="stage">
+    <div class="win" style="left: 16px; top: 18px; width: 594px"><div class="bar"><i></i><i></i><i></i><span>spy-vs-spy.md &gt; United Kingdom</span></div><pre data-file="spy-vs-spy.md" data-from="^## United Kingdom" data-lines="17"></pre></div>
+  </div>
+</section>
+
+<section class="tile flip" id="tile-culture-as-cover">
+  <div class="text">
+    <div class="no">02 <b>//</b> culture_as_cover</div>
+    <h3>Culture as Cover: the centres</h3>
+    <p>The second list. Cultural centres country by country, the ones a country runs abroad and the foreign ones on its soil, with the intelligence links and concerns reported about them.</p>
+    <div class="chips"><span data-n="cultural_centers.entries"> entries</span><span data-n="cultural_centers.countries"> countries</span><span data-n="cultural_centers.websites"> links</span></div>
+  </div>
+  <div class="stage">
+    <div class="win" style="left: 16px; top: 18px; width: 594px"><div class="bar"><i></i><i></i><i></i><span>cultural-centers.md &gt; Albania</span></div><pre data-file="cultural-centers.md" data-from="^## Albania" data-lines="19"></pre></div>
+  </div>
+</section>
+
+<section class="tile" id="tile-alliances">
+  <div class="text">
+    <div class="no">03 <b>//</b> alliances</div>
+    <h3>Who shares with whom</h3>
+    <p>Five Eyes, Nine Eyes, Fourteen Eyes and the international bodies, each with its members and the services that sit at the table.</p>
+    <div class="chips"><span>Five Eyes</span><span>Nine Eyes</span><span>Fourteen Eyes</span><span data-n="topics.International Organizations"> international bodies</span></div>
+  </div>
+  <div class="stage">
+    <div class="win" style="left: 16px; top: 18px; width: 594px"><div class="bar"><i></i><i></i><i></i><span>spy-vs-spy.md &gt; Five Eyes Alliance</span></div><pre class="wrap" data-file="spy-vs-spy.md" data-from="^## Five Eyes Alliance" data-lines="18"></pre></div>
+  </div>
+</section>
+
+<section class="tile flip" id="tile-programs-and-vendors">
+  <div class="text">
+    <div class="no">04 <b>//</b> programs_and_vendors</div>
+    <h3>Programs, contractors, vendors</h3>
+    <p>After the countries come the topics: surveillance programs that have been disclosed, counter-terrorism units, private intelligence firms and the companies that sell the tools.</p>
+    <div class="chips"><span data-n="topics.Surveillance Programs (Disclosed)"> programs</span><span data-n="topics.Private Intelligence Firms &amp; Contractors"> firms</span><span data-n="topics.Tech Companies &amp; Surveillance"> tech companies</span></div>
+  </div>
+  <div class="stage">
+    <div class="win" style="left: 16px; top: 18px; width: 594px"><div class="bar"><i></i><i></i><i></i><span>spy-vs-spy.md &gt; Surveillance Programs (Disclosed)</span></div><pre data-file="spy-vs-spy.md" data-from="^## Surveillance Programs" data-lines="19"></pre></div>
+  </div>
+</section>
+
+<section class="tile" id="tile-counted">
+  <div class="text">
+    <div class="no">05 <b>//</b> counted</div>
+    <h3>Counted, not guessed</h3>
+    <p>A script counts every entry and every country in both files and follows every link in the tables of contents. The numbers on this page are what it printed.</p>
+    <div class="chips"><span>tools/list_stats.py</span><span id="dead"></span><span id="day"></span></div>
+  </div>
+  <div class="stage">
+    <div class="win" style="left: 16px; top: 78px; width: 594px"><div class="bar"><i></i><i></i><i></i><span>py tools/list_stats.py</span></div><pre class="wrap" id="stats"></pre></div>
+  </div>
+</section>
+
+<section class="foot" id="foot">
+  <img id="cut" alt="">
+  <div><strong>FED</strong><small>Ringmast4r<em>·</em>spy vs spy<em>·</em>culture as cover</small></div>
+  <img id="spies" src="FED.png" alt="">
+</section>
+
+<script>addEventListener('error', e => { window.failed = e.message; }); addEventListener('unhandledrejection', e => { window.failed = String(e.reason && e.reason.stack || e.reason); });</script>
+<script type="module">
+  // behind every tile: the rings of the turntable, spreading from the line where black meets white
+  document.querySelectorAll('.tile, .foot').forEach(tile => {
+    const foot = tile.className === 'foot', W = 1200, H = tile.offsetHeight, c = document.createElement('canvas'), x = c.getContext('2d');
+    const seam = foot ? 836 : tile.classList.contains('flip') ? 648 : 552;
+    c.width = W * 2; c.height = H * 2; x.scale(2, 2); tile.prepend(c);
+    for (let i = 0; i < 8; i++) {
+      const s = 0.30 + i * 0.30, a = 0.55 * (1 - i / 8) ** 1.3;
+      x.beginPath(); x.ellipse(seam, H * 0.94, 230 * s, 120 * s, 0, 0, Math.PI * 2);
+      x.strokeStyle = `rgba(181,164,54,${a})`; x.lineWidth = 1.3; x.stroke();
+    }
+  });
+
+  // the windows: lines of the files themselves, coloured but not changed
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const paint = line => esc(line)
+    .replace(/^(#{2,4} .*)$/, '<b>$1</b>')
+    .replace(/\*\*(.+?)\*\*/g, '<u>**$1**</u>')
+    .replace(/(https?:\/\/\S+)/, '<i>$1</i>');
+  const files = {};
+  for (const pre of document.querySelectorAll('pre[data-file]')) {
+    const lines = files[pre.dataset.file] ??= (await (await fetch(pre.dataset.file)).text()).replace(/\r/g, '').split('\n');
+    const from = lines.findIndex(l => new RegExp(pre.dataset.from).test(l));
+    if (from < 0) throw new Error('not found: ' + pre.dataset.from);
+    const out = lines.slice(from, from + +pre.dataset.lines);
+    while (out.length && !out[out.length - 1].trim()) out.pop();
+    pre.innerHTML = out.map(paint).join('\n');
+  }
+  const stats = await (await fetch('stats.json')).json();
+  const printed = (await (await fetch('stats.txt')).text()).trim().split('\n');
+  document.getElementById('stats').innerHTML = printed.map(l => esc(l)
+    .replace(/^(\w+):/, '<b>$1:</b>').replace(/(\d[\d,]*) (entries|countries and regions|website lines)/g, '<u>$1</u> $2').replace(/^(\s+most entries:)/, '<i>$1</i>')).join('\n');
+  const pick = path => path.split('.').reduce((o, k) => o[k], stats);
+  for (const span of document.querySelectorAll('[data-n]')) {
+    const [head, ...rest] = span.dataset.n.split('.');
+    const n = head === 'topics' ? stats.spy_vs_spy.topic_entries[rest.join('.')] : pick(span.dataset.n);
+    if (typeof n !== 'number') throw new Error('no number for ' + span.dataset.n);
+    span.textContent = n.toLocaleString('en-US') + span.textContent;
+  }
+  const dead = stats.spy_vs_spy.dead_links.length + stats.cultural_centers.dead_links.length;
+  document.getElementById('dead').textContent = dead + ' dead links';
+  document.getElementById('day').textContent = stats.day;
+
+  // nothing may be cut off: the capture stops when a text is wider than its window or a window runs out of its tile
+  window.tooBig = () => [...document.querySelectorAll('pre')].filter(p => p.scrollWidth > p.clientWidth + 1)
+    .map(p => p.textContent.slice(0, 50) + ': ' + p.scrollWidth + ' > ' + p.clientWidth)
+    .concat([...document.querySelectorAll('.tile .win')].filter(w => w.offsetTop + w.offsetHeight > 392).map(w => w.closest('.tile').id + ': window ends at ' + (w.offsetTop + w.offsetHeight)))
+    .concat([...document.querySelectorAll('.text')].filter(t => t.scrollHeight > t.clientHeight + 1).map(t => t.closest('.tile').id + ': text is ' + t.scrollHeight + ' tall'));
+  document.body.dataset.ready = '1';
+</script>
+</body>
+</html>

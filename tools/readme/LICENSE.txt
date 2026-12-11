@@ -1,0 +1,9 @@
+The drawings in this folder belong to Ringmast4r.
+
+hero.html, hero.js, type.html, tiles.html and demo.html draw the top hat, the card file, the tiles and the page of the film.
+You may read them and learn from them, but please don't use the drawings for anything else.
+
+The two spies are not drawn here. They come from FED.png at the top of the repository: the characters of Spy vs Spy, the MAD
+Magazine comic strip created by Antonio Prohías. They belong to their owner and are shown as a nod to the strip.
+
+three.js and the typefaces in vendor/ come with their own licences, which are next to them.
