@@ -5,7 +5,8 @@
 spy-vs-spy.md is turned into a page the way GitHub shows a Markdown file (markdown-it, the same grammar), and the page is filmed
 while it scrolls: the top with the two spies, the counted numbers, the table of contents, then a fast run down the list that
 stops on the United Kingdom. Every word in the film is the file's own. The badges, which are pictures from other sites, are left
-out, because nothing outside this folder is fetched.
+out, because nothing outside this folder is fetched. The moving picture at the top of the list stands still in the film (its
+first moment), so the film shows the page and not two films at once. Run render_hero.py --page spy first.
 """
 import io
 import re
@@ -20,7 +21,7 @@ from render_hero import MEDIA, ORIGIN, ROOT, quiet, serve_from
 FPS, SIZE = 12, {"width": 1000, "height": 600}
 LARGEST = 4_500_000
 # (seconds, where): the page rests on a heading for the first number of seconds, then moves to the next in the second number
-PLAN = [("top", 1.2, 2.2), ("Quick Stats", 1.6, 1.8), ("Table of Contents", 1.0, 2.6), ("United Kingdom", 2.2, 0)]
+PLAN = [("top", 1.4, 2.4), ("Quick Stats", 1.6, 1.8), ("Table of Contents", 1.0, 2.6), ("United Kingdom", 2.2, 0)]
 
 
 def ease(t):
@@ -29,13 +30,25 @@ def ease(t):
 
 def page_of_list():
     text = (ROOT / "spy-vs-spy.md").read_text(encoding="utf-8")
-    text = re.sub(r"!\[[^\]]*\]\(https?://[^)]+\)", "", text)                  # pictures from other sites
+    text = re.sub(r"!\[[^\]]*\]\(https?://[^)]+\)", "", text)                  # pictures from other sites, written as Markdown
+    text = re.sub(r'<img[^>]+src="https?://[^"]+"[^>]*>', "", text)            # and written as HTML
     return MarkdownIt("commonmark", {"html": True}).enable("table").render(text)
+
+
+def still(file):
+    """The first moment of a moving picture, as a picture that stands still."""
+    out = io.BytesIO()
+    Image.open(file).convert("RGB").save(out, "WEBP", quality=90)
+    return out.getvalue()
 
 
 def main():
     quiet()
-    made = {"list.html": page_of_list(), "FED.png": (ROOT / "FED.png").read_bytes()}
+    hero = MEDIA / "hero-spy-vs-spy.webp"
+    if not hero.exists():
+        sys.exit("run render_hero.py --page spy first: the list opens with that picture")
+    made = {"list.html": page_of_list(), "FED.png": (ROOT / "FED.png").read_bytes(),
+            "docs/media/hero-spy-vs-spy.webp": still(hero), "docs/media/foot.webp": (MEDIA / "foot.webp").read_bytes()}
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport=SIZE)

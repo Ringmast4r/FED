@@ -1,16 +1,27 @@
+<p align="center">
+  <img src="docs/media/hero-culture-as-cover.webp" width="100%" alt="Culture as Cover: the Ringmast4r top hat turns in the middle of a card file of cultural networks (Confucius Institute, Goethe-Institut, British Council, Russian House, Alliance Française, Yunus Emre Institute, Instituto Cervantes, Japan Foundation), with the white spy on a black wall to the left and the black spy on a white wall to the right">
+</p>
+
+<!-- counted:head (tools/list_stats.py --write puts the numbers between these two comment lines) -->
+<p align="center"><b>FED</b>&nbsp;&nbsp;·&nbsp;&nbsp;CULTURE AS COVER&nbsp;&nbsp;·&nbsp;&nbsp;4,376 ENTRIES IN 121 COUNTRIES&nbsp;&nbsp;·&nbsp;&nbsp;COUNTED DECEMBER 11, 2026</p>
+
+<p align="center">
+<a href="#table-of-contents"><img src="https://img.shields.io/badge/Entries-4%2C376-85791F?style=for-the-badge&labelColor=000000" alt="4,376 entries"></a>
+<a href="#table-of-contents"><img src="https://img.shields.io/badge/Countries-121-85791F?style=for-the-badge&labelColor=000000" alt="121 countries"></a>
+<a href="#table-of-contents"><img src="https://img.shields.io/badge/Links-335-000000?style=for-the-badge&labelColor=000000" alt="335 links"></a>
+<a href="spy-vs-spy.md"><img src="https://img.shields.io/badge/First_list-Spy_vs_Spy-000000?style=for-the-badge&labelColor=000000" alt="The first list: Spy vs Spy"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/Back_to-FED-000000?style=for-the-badge&labelColor=000000" alt="Back to FED"></a>
+</p>
+<!-- /counted:head -->
+
 <div align="center">
 
 # Culture as Cover: The Hidden Intersection of Espionage and Cultural Diplomacy
 ## A Global Database of Cultural Centers and Their Intelligence Connections
 
-<img src="FED.png" alt="FED - Cultural Centers Database" width="600"/>
+<img src="FED.png" alt="Spy vs Spy: the white spy with a stick of dynamite and the black spy with a bomb, back to back" width="600"/>
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED-cultural-centers&label=Total%20Views&countColor=%23263759&style=for-the-badge&labelStyle=upper)
-
-![Status](https://img.shields.io/badge/Status-Classified-red?style=for-the-badge)
-![Entries](https://img.shields.io/badge/Entries-4%2C376-blue?style=for-the-badge)
-![Countries](https://img.shields.io/badge/Countries-121-green?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Updated-2025--11--10-orange?style=for-the-badge)
+<img src="https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED-cultural-centers&label=Total%20Views&labelColor=%23000000&countColor=%2385791F&style=for-the-badge&labelStyle=upper" alt="Total views">
 
 </div>
 
@@ -9619,3 +9630,5 @@ The intersection of culture and intelligence remains as relevant today as during
 **Maintained by**: ringmast4r
 **Repository**: https://github.com/Ringmast4r/FED
 **Related Database**: [SPY vs SPY - Intelligence Agencies](spy-vs-spy.md)
+
+<p align="center"><img src="docs/media/foot.webp" width="100%" alt="FED · Ringmast4r · spy vs spy · culture as cover"></p>

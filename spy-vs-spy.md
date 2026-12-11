@@ -1,16 +1,27 @@
+<p align="center">
+  <img src="docs/media/hero-spy-vs-spy.webp" width="100%" alt="Spy vs Spy: the Ringmast4r top hat turns in the middle of a card file of intelligence services (CIA, FSB, MI6, MSS, Mossad, DGSE, BND, ISI), with the white spy on a black wall to the left and the black spy on a white wall to the right">
+</p>
+
+<!-- counted:head (tools/list_stats.py --write puts the numbers between these two comment lines) -->
+<p align="center"><b>FED</b>&nbsp;&nbsp;·&nbsp;&nbsp;SPY VS SPY&nbsp;&nbsp;·&nbsp;&nbsp;1,224 ENTRIES IN 196 COUNTRIES AND REGIONS&nbsp;&nbsp;·&nbsp;&nbsp;COUNTED DECEMBER 11, 2026</p>
+
+<p align="center">
+<a href="#table-of-contents"><img src="https://img.shields.io/badge/Entries-1%2C224-85791F?style=for-the-badge&labelColor=000000" alt="1,224 entries"></a>
+<a href="#table-of-contents"><img src="https://img.shields.io/badge/Countries_and_regions-196-85791F?style=for-the-badge&labelColor=000000" alt="196 countries and regions"></a>
+<a href="#-quick-stats"><img src="https://img.shields.io/badge/Official_sites-245-000000?style=for-the-badge&labelColor=000000" alt="245 official sites"></a>
+<a href="cultural-centers.md"><img src="https://img.shields.io/badge/Second_list-Culture_as_Cover-000000?style=for-the-badge&labelColor=000000" alt="The second list: Culture as Cover"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/Back_to-FED-000000?style=for-the-badge&labelColor=000000" alt="Back to FED"></a>
+</p>
+<!-- /counted:head -->
+
 <div align="center">
 
 # 🕵️ SPY vs SPY 🕵️
 ## The Ultimate Global Intelligence Agency Rolodex
 
-<img src="FED.png" alt="FED - Global Intelligence Agency Database" width="600"/>
+<img src="FED.png" alt="Spy vs Spy: the white spy with a stick of dynamite and the black spy with a bomb, back to back" width="600"/>
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED&label=Total%20Views&countColor=%23263759&style=for-the-badge&labelStyle=upper)
-
-![Status](https://img.shields.io/badge/Status-Classified-red?style=for-the-badge)
-![Agencies](https://img.shields.io/badge/Total_Entities-1%2C224-blue?style=for-the-badge)
-![Countries](https://img.shields.io/badge/Countries_&_Regions-196-green?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Updated-2026--12--11-orange?style=for-the-badge)
+<img src="https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED&label=Total%20Views&labelColor=%23000000&countColor=%2385791F&style=for-the-badge&labelStyle=upper" alt="Total views">
 
 </div>
 
@@ -20,6 +31,7 @@
 
 ## 📊 Quick Stats
 
+<!-- counted:stats (tools/list_stats.py --write puts the table between these two comment lines) -->
 Counted from this file by `tools/list_stats.py`, not estimated.
 
 | Section | Entries | Starts with |
@@ -41,6 +53,8 @@ Counted from this file by `tools/list_stats.py`, not estimated.
 | **International Organizations** | 8 | Interpol, Europol, NATO Intelligence, EU INTCEN, CTG |
 | **Countries and regions** | 196 | Afghanistan to Zimbabwe |
 | **Total entries** | 1,224 | 1,003 under countries, 221 under topics |
+
+<!-- /counted:stats -->
 
 </div>
 
@@ -5443,3 +5457,5 @@ All information provided here is publicly available and unclassified.
 ![Made with love](https://img.shields.io/badge/Made_with-❤️-ff69b4?style=for-the-badge&labelColor=000000) ![by](https://img.shields.io/badge/by-ringmast4r-9cf?style=for-the-badge&labelColor=000000) ![kissy face](https://img.shields.io/badge/😘-ff69b4?style=for-the-badge&labelColor=000000)
 
 </div>
+
+<p align="center"><img src="docs/media/foot.webp" width="100%" alt="FED · Ringmast4r · spy vs spy · culture as cover"></p>

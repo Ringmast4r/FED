@@ -19,8 +19,16 @@
 </head>
 <body>
 <div class="box">
-  <div class="name">FED</div>
-  <div class="tag">the global intelligence rolodex<i>·</i>spy vs spy<i>·</i>culture as cover</div>
+  <div class="name" id="name">FED</div>
+  <div class="tag" id="tag">the global intelligence rolodex<i>·</i>spy vs spy<i>·</i>culture as cover</div>
 </div>
+<script>
+  // ?name=SPY VS SPY&size=58&space=.2&tag=one|two|three  (the | becomes the red dot)
+  const q = new URLSearchParams(location.search), name = document.getElementById('name');
+  if (q.get('name')) name.textContent = q.get('name');
+  if (q.get('size')) name.style.fontSize = q.get('size') + 'px';
+  if (q.get('space')) name.style.letterSpacing = name.style.textIndent = q.get('space') + 'em';
+  if (q.get('tag')) document.getElementById('tag').innerHTML = q.get('tag').split('|').map(t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')).join('<i>·</i>');
+</script>
 </body>
 </html>

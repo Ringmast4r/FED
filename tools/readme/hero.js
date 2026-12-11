@@ -1,6 +1,6 @@
 // The README's moving picture: the Ringmast4r top hat stands in the middle of a card file that turns around it.
-// Sixteen index cards ride on two brass rails, white and black by turns, and each one names a service that is in the list
-// (spy-vs-spy.md). The hat is the one from the Ringmast4r profile page (same proportions, measured from the brand photo).
+// Sixteen index cards ride on two brass rails, white and black by turns. For the README and the agency list each one names a
+// service that is in spy-vs-spy.md; for the cultural centres list (?set=culture) each names a network that is in cultural-centers.md. The hat is the one from the Ringmast4r profile page (same proportions, measured from the brand photo).
 //
 // Everything repeats after exactly one loop, so the last frame meets the first: the hat turns once one way, and the card file
 // makes half a turn the other way. The sixteen cards are eight cards twice, so half a turn puts every card where its twin was.
@@ -208,17 +208,33 @@ function buildHat() {
 }
 
 // ---------- the card file: eight cards, twice, on two rails around the hat ----------
-// Every service named here is in spy-vs-spy.md under the country on its tab.
-const SERVICES = [
-  { acr: 'CIA', name: 'CENTRAL INTELLIGENCE AGENCY', country: 'UNITED STATES' },
-  { acr: 'FSB', name: 'FEDERAL SECURITY SERVICE', country: 'RUSSIA' },
-  { acr: 'MI6', name: 'SECRET INTELLIGENCE SERVICE', country: 'UNITED KINGDOM' },
-  { acr: 'MSS', name: 'MINISTRY OF STATE SECURITY', country: 'CHINA' },
-  { acr: 'MOSSAD', name: 'INSTITUTE FOR INTELLIGENCE AND SPECIAL OPERATIONS', country: 'ISRAEL' },
-  { acr: 'DGSE', name: 'DIRECTORATE-GENERAL FOR EXTERNAL SECURITY', country: 'FRANCE' },
-  { acr: 'BND', name: 'FEDERAL INTELLIGENCE SERVICE', country: 'GERMANY' },
-  { acr: 'ISI', name: 'INTER-SERVICES INTELLIGENCE', country: 'PAKISTAN' },
-];
+// ?set=agencies: every service named here is in spy-vs-spy.md under the country on its tab.
+// ?set=culture: every network named here is in cultural-centers.md; the tab is the country it comes from.
+// `big` is what the card says in large type; a | starts a second line.
+const SETS = {
+  agencies: [
+    { big: 'CIA', name: 'CENTRAL INTELLIGENCE AGENCY', country: 'UNITED STATES' },
+    { big: 'FSB', name: 'FEDERAL SECURITY SERVICE', country: 'RUSSIA' },
+    { big: 'MI6', name: 'SECRET INTELLIGENCE SERVICE', country: 'UNITED KINGDOM' },
+    { big: 'MSS', name: 'MINISTRY OF STATE SECURITY', country: 'CHINA' },
+    { big: 'MOSSAD', name: 'INSTITUTE FOR INTELLIGENCE AND SPECIAL OPERATIONS', country: 'ISRAEL' },
+    { big: 'DGSE', name: 'DIRECTORATE-GENERAL FOR EXTERNAL SECURITY', country: 'FRANCE' },
+    { big: 'BND', name: 'FEDERAL INTELLIGENCE SERVICE', country: 'GERMANY' },
+    { big: 'ISI', name: 'INTER-SERVICES INTELLIGENCE', country: 'PAKISTAN' },
+  ],
+  culture: [
+    { big: 'CONFUCIUS|INSTITUTE', name: 'CULTURAL CENTRES', country: 'CHINA' },
+    { big: 'GOETHE|INSTITUT', name: 'CULTURAL CENTRES', country: 'GERMANY' },
+    { big: 'BRITISH|COUNCIL', name: 'CULTURAL CENTRES', country: 'UNITED KINGDOM' },
+    { big: 'RUSSIAN|HOUSE', name: 'ROSSOTRUDNICHESTVO', country: 'RUSSIA' },
+    { big: 'ALLIANCE|FRANÇAISE', name: 'CULTURAL CENTRES', country: 'FRANCE' },
+    { big: 'YUNUS EMRE|INSTITUTE', name: 'CULTURAL CENTRES', country: 'TURKEY' },
+    { big: 'INSTITUTO|CERVANTES', name: 'CULTURAL CENTRES', country: 'SPAIN' },
+    { big: 'JAPAN|FOUNDATION', name: 'CULTURAL CENTRES', country: 'JAPAN' },
+  ],
+};
+const SERVICES = SETS[q.get('set') || 'agencies'];
+if (!SERVICES) throw new Error('no set of cards named ' + q.get('set'));
 const CARDS = 16, RING = 2.12, CW = 0.80, CARD_H = 0.56, TILT = 0.17;
 const PAPER = '#f6f3ea', INK = '#0c0c0e', RED = '#d4202a';
 const carousel = new THREE.Group(); world.add(carousel);
@@ -247,8 +263,11 @@ function cardTexture(s, white, slot, back) {
     g.fillText(s.name, 38, 112, 564);
     g.fillStyle = RED; g.fillRect(34, 128, 572, 6);
     g.fillStyle = ink; g.textAlign = 'center';
-    g.font = '500 150px "DM Mono"'; g.letterSpacing = '4px';
-    g.fillText(s.acr, 322, 292, 540);
+    const lines = s.big.split('|'), longest = Math.max(...lines.map(l => l.length));
+    const size = Math.min(lines.length === 1 ? 150 : 92, Math.floor(548 / (longest * 0.64)));    // DM Mono: every letter is 0.6 of the size wide
+    g.font = `500 ${size}px "DM Mono"`; g.letterSpacing = lines.length === 1 ? '4px' : '2px';
+    if (lines.length === 1) g.fillText(lines[0], 322, 292, 540);
+    else lines.forEach((l, k) => g.fillText(l, 321, 232 + size * 0.36 + k * size * 1.12 - size * 0.2, 548));
     g.globalAlpha = 0.28; g.fillRect(34, 334, 572, 3); g.globalAlpha = 1;
   } else {
     g.fillStyle = RED; g.fillRect(34, 128, 572, 6);

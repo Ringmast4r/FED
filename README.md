@@ -16,6 +16,7 @@
 <a href="https://github.com/Ringmast4r/FED/stargazers"><img src="https://img.shields.io/github/stars/Ringmast4r/FED?style=flat-square&color=85791F&labelColor=000000" alt="Stars"></a>
 <a href="https://github.com/Ringmast4r/FED/network/members"><img src="https://img.shields.io/github/forks/Ringmast4r/FED?style=flat-square&color=85791F&labelColor=000000" alt="Forks"></a>
 <a href="https://github.com/Ringmast4r/FED/commits/master"><img src="https://img.shields.io/github/last-commit/Ringmast4r/FED?style=flat-square&color=85791F&labelColor=000000" alt="Last commit"></a>
+<img src="https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED&label=Total%20Views&labelColor=%23000000&countColor=%2385791F&style=flat-square" alt="Total views">
 </p>
 
 <br>
@@ -55,7 +56,7 @@ FED is a reference you look things up in. **Spy vs Spy** goes country by country
 
 <p align="center"><img src="docs/media/demo.webp" width="100%" alt="Spy vs Spy as a page: the title and the two spies, the counted numbers, the table of contents from Afghanistan to Zimbabwe, then a fast run down the list that stops on the United Kingdom and its services"></p>
 
-The list itself, filmed as it scrolls: the top, the counted numbers, the table of contents, and a run down the countries that stops on the United Kingdom. Every word in the film is from `spy-vs-spy.md`. The small badges at the top of that file are pictures from another site and are left out of the film.
+The list itself, filmed as it scrolls: the top, the counted numbers, the table of contents, and a run down the countries that stops on the United Kingdom. Every word in the film is from `spy-vs-spy.md`. The badges at the top of that file are pictures from another site and are left out of the film, and the moving picture above them stands still in it.
 
 <br>
 
@@ -123,10 +124,11 @@ flowchart LR
   B["cultural-centers.md<br>4,376 entries"] --> C
   C --> D["numbers in this README<br>and on the tiles"]
   A --> E["capture_demo.py<br>the film of the list"]
-  F["hero.js: top hat and card file<br>FED.png: the two spies"] --> G["render_hero.py<br>the moving picture"]
+  C --> H["the counted lines at the top<br>of both lists (--write)"]
+  F["hero.js: top hat and card file<br>FED.png: the two spies"] --> G["render_hero.py<br>three moving pictures:<br>this page and one for each list"]
 ```
 
-The repository is two Markdown files. Nothing is built from them and nothing runs: GitHub shows them as they are. The script only counts, and the README's pictures are made from the files and from the counts, so they cannot say something the lists do not.
+The repository is two Markdown files. Nothing is built from them and nothing runs: GitHub shows them as they are. The script only counts, and writes what it counted into the top of each list. The pictures are made from the files and from the counts, so they cannot say something the lists do not.
 
 <br>
 
@@ -136,7 +138,7 @@ The repository is two Markdown files. Nothing is built from them and nothing run
 |:--|:--|:--|
 | The lists | Markdown, read on GitHub | GitHub Flavored Markdown |
 | Counting | [`tools/list_stats.py`](tools/list_stats.py), Python standard library only | Python 3.13 |
-| README: moving picture | three.js scene ([`hero.js`](tools/readme/hero.js)) drawn in headless Chromium, put together by [`render_hero.py`](tools/readme/render_hero.py) | three.js r180, Playwright 1.60.0, Pillow 13.0.0, NumPy 2.4.4 |
+| Moving pictures: this page and the top of each list | three.js scene ([`hero.js`](tools/readme/hero.js)) drawn in headless Chromium, put together by [`render_hero.py`](tools/readme/render_hero.py) | three.js r180, Playwright 1.60.0, Pillow 13.0.0, NumPy 2.4.4 |
 | README: tiles and foot strip | [`tiles.html`](tools/readme/tiles.html) photographed at 2x by [`capture_tiles.py`](tools/readme/capture_tiles.py) | Playwright 1.60.0 |
 | README: film | [`demo.html`](tools/readme/demo.html) filmed by [`capture_demo.py`](tools/readme/capture_demo.py); Markdown turned into a page by markdown-it-py | markdown-it-py 4.0.0 |
 | Type in the pictures | Cinzel Decorative, DM Mono | SIL Open Font License |
@@ -148,19 +150,23 @@ The repository is two Markdown files. Nothing is built from them and nothing run
 | [`spy-vs-spy.md`](spy-vs-spy.md) | The agency list: countries A to Z, then alliances and topics |
 | [`cultural-centers.md`](cultural-centers.md) | The cultural centres list, countries A to Z |
 | [`FED.png`](FED.png) | The two spies. Both lists and this page show it |
-| [`tools/list_stats.py`](tools/list_stats.py) | Counts entries and countries, checks every link in the tables of contents |
+| [`tools/list_stats.py`](tools/list_stats.py) | Counts entries and countries, checks every link in the tables of contents, and with `--write` puts the counts into the top of both lists |
 | [`docs/added-2026-12-11-sources.tsv`](docs/added-2026-12-11-sources.tsv) | One source for each entry added for the 29 countries that were in no list |
 | [`tools/readme/`](tools/readme) | Everything that makes the pictures in `docs/media/` |
 
 **Making the pictures again** (Python 3.13 with Playwright, Pillow, NumPy and markdown-it-py):
 
 ```bash
-py -3.13 -B tools/list_stats.py                          # the counts; exits 1 if a contents link leads nowhere
+py -3.13 -B tools/list_stats.py --write                  # the counts, written into the top of both lists; exits 1 if a contents link leads nowhere
 py -3.13 -B tools/readme/render_hero.py --stills 0 0.3   # look at two moments first
-py -3.13 -B tools/readme/render_hero.py --frames 120     # docs/media/hero.webp
+py -3.13 -B tools/readme/render_hero.py --frames 120     # docs/media/hero.webp, for this page
+py -3.13 -B tools/readme/render_hero.py --frames 120 --page spy       # the top of spy-vs-spy.md
+py -3.13 -B tools/readme/render_hero.py --frames 120 --page culture   # the top of cultural-centers.md
 py -3.13 -B tools/readme/capture_tiles.py                # the tiles and the foot strip
 py -3.13 -B tools/readme/capture_demo.py                 # docs/media/demo.webp
 ```
+
+After a list changes, the numbers in this README (the line of facts, the badges, the block under `> what_is_this`, the picture descriptions) are changed by hand to what the script prints.
 
 **Licences of what the pictures are made with**
 

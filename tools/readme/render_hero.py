@@ -1,8 +1,11 @@
-"""Renders the README's moving picture: docs/media/hero.webp, 1200 x 630, 120 frames, 4 seconds, no seam.
+"""Renders the moving pictures: 1200 x 630, 120 frames, 4 seconds, no seam.
 
   py -3.13 -B render_hero.py --stills 0 0.25 0.5    look first: the stills go to the folder it prints
   py -3.13 -B render_hero.py --frames 120           the whole loop; takes a while, run it in the background. A stopped run goes on
                                                     where it was, so pass --fresh after changing the scene
+  --page readme     docs/media/hero.webp                    the README: the card file holds intelligence services, the name is FED
+  --page spy        docs/media/hero-spy-vs-spy.webp         top of spy-vs-spy.md: the same cards, the name is SPY VS SPY
+  --page culture    docs/media/hero-culture-as-cover.webp   top of cultural-centers.md: the cards are cultural networks
 
 The scene (hero.html, hero.js, three.js in vendor/) runs in headless Chromium through Playwright's request routing: no local server,
 and every address outside this folder is refused.
@@ -43,6 +46,11 @@ WHITE = np.array((244, 241, 233), np.float32)
 SPY_HEIGHT = 404                                           # how tall the spies stand in the picture, in pixels
 SPY_MIDDLE = 156                                           # the white spy's middle, from the left edge; the black spy's, from the right
 FUSES = ((0.064, 0.172, 1.0), (0.866, 0.368, 0.8))         # where the two fuses burn in FED.png (x, y as parts of the picture) and how large
+PAGES = {                                                  # file, which cards (hero.js ?set=), and the type (type.html)
+    "readme": ("hero.webp", "agencies", ""),
+    "spy": ("hero-spy-vs-spy.webp", "agencies", "?name=SPY VS SPY&size=60&space=.22&tag=the agency rolodex|every service|country by country"),
+    "culture": ("hero-culture-as-cover.webp", "culture", "?name=CULTURE AS COVER&size=46&space=.16&tag=the cultural centres|country by country|a FED list"),
+}
 
 
 def quiet():
@@ -82,11 +90,11 @@ def premultiplied(im, size=None):
     return a.clip(0, 1)
 
 
-def type_layer(browser):
+def type_layer(browser, words=""):
     """The name and the line under it. Left of the middle it stays white; right of it the white turns black and the red stays."""
     page = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=2)
     serve_from(page)
-    page.goto(f"{ORIGIN}/type.html")
+    page.goto(f"{ORIGIN}/type.html{words}")
     page.evaluate("document.fonts.ready")
     assert page.evaluate("document.fonts.check('700 40px \"Cinzel Decorative\"') && document.fonts.check('500 13px \"DM Mono\"')")
     png = page.screenshot(omit_background=True)
@@ -175,14 +183,14 @@ def spark(img, cx, cy, size, phase, turns):
 
 
 class Scene:
-    def __init__(self, p, cpu, scale):
+    def __init__(self, p, cpu, scale, cards="agencies", words=""):
         gl = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] if cpu else ["--use-angle=d3d11", "--ignore-gpu-blocklist"]
         self.browser = p.chromium.launch(args=gl)
-        self.type = type_layer(self.browser)
+        self.type = type_layer(self.browser, words)
         self.page = self.browser.new_page(viewport={"width": W, "height": H})
         self.page.set_default_timeout(600_000)
         serve_from(self.page)
-        self.page.goto(f"{ORIGIN}/hero.html?w={round(W * scale)}&h={round(H * scale)}")
+        self.page.goto(f"{ORIGIN}/hero.html?w={round(W * scale)}&h={round(H * scale)}&set={cards}")
         self.page.wait_for_function("document.body.dataset.ready === '1' || !!document.body.dataset.error")
         if err := self.page.evaluate("document.body.dataset.error || ''"):
             raise SystemExit("the page says: " + err)
@@ -220,16 +228,18 @@ def main():
     ap.add_argument("--quality", type=int, default=80, help="where the packing starts; it goes down until the file is small enough")
     ap.add_argument("--cpu", action="store_true")
     ap.add_argument("--fresh", action="store_true", help="throw away the frames of an earlier run")
+    ap.add_argument("--page", choices=list(PAGES), default="readme", help="which of the three pictures")
     a = ap.parse_args()
     if a.cpu:
         quiet()
-    out = WORK / "frames"
+    name, cards, words = PAGES[a.page]
+    out = WORK / f"frames-{a.page}"
     if a.fresh:
         shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True, exist_ok=True)
     print("working in", out, flush=True)
     with sync_playwright() as p:
-        scene = Scene(p, a.cpu, a.scale)
+        scene = Scene(p, a.cpu, a.scale, cards, words)
         for phase in a.stills:
             t = time.time()
             scene.frame(phase).save(out / f"still-{phase:.3f}.png")
@@ -244,7 +254,7 @@ def main():
         files = [out / f"frame-{i:03d}.png" for i in range(a.frames)]
         frames = [Image.open(f).convert("RGB") for f in files]
         MEDIA.mkdir(parents=True, exist_ok=True)
-        hero, quality = MEDIA / "hero.webp", a.quality
+        hero, quality = MEDIA / name, a.quality
         while True:
             frames[0].save(hero, save_all=True, append_images=frames[1:], duration=round(4000 / a.frames), loop=0, quality=quality, method=4)
             print(f"{hero.name}: {hero.stat().st_size // 1024} KB at quality {quality}", flush=True)
