@@ -8,8 +8,8 @@
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED-cultural-centers&label=Total%20Views&countColor=%23263759&style=for-the-badge&labelStyle=upper)
 
 ![Status](https://img.shields.io/badge/Status-Classified-red?style=for-the-badge)
-![Centers](https://img.shields.io/badge/Total_Centers-500+-blue?style=for-the-badge)
-![Countries](https://img.shields.io/badge/Countries-155-green?style=for-the-badge)
+![Entries](https://img.shields.io/badge/Entries-4%2C376-blue?style=for-the-badge)
+![Countries](https://img.shields.io/badge/Countries-121-green?style=for-the-badge)
 ![Updated](https://img.shields.io/badge/Updated-2025--11--10-orange?style=for-the-badge)
 
 </div>

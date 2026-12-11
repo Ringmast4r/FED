@@ -8,9 +8,9 @@
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=Ringmast4r%2FFED&label=Total%20Views&countColor=%23263759&style=for-the-badge&labelStyle=upper)
 
 ![Status](https://img.shields.io/badge/Status-Classified-red?style=for-the-badge)
-![Agencies](https://img.shields.io/badge/Total_Entities-925+-blue?style=for-the-badge)
-![Countries](https://img.shields.io/badge/Countries_&_Regions-179-green?style=for-the-badge)
-![Updated](https://img.shields.io/badge/Updated-2025--11--10-orange?style=for-the-badge)
+![Agencies](https://img.shields.io/badge/Total_Entities-1%2C224-blue?style=for-the-badge)
+![Countries](https://img.shields.io/badge/Countries_&_Regions-196-green?style=for-the-badge)
+![Updated](https://img.shields.io/badge/Updated-2026--12--11-orange?style=for-the-badge)
 
 </div>
 
@@ -20,27 +20,27 @@
 
 ## 📊 Quick Stats
 
-| Category | Count | Top 5 by Entity Count |
+Counted from this file by `tools/list_stats.py`, not estimated.
+
+| Section | Entries | Starts with |
 |----------|-------|----------------------|
-| **United States** | 75+ | NSA, CIA, FBI, DIA, DHS, DEA, ATF, ICE |
-| **United Kingdom** | 35+ | MI6, MI5, GCHQ, DI, Special Branch |
-| **Israel** | 42 | Mossad, Shin Bet, Unit 8200, Aman, NSO Group |
-| **China** | 28+ | MSS, PLA SSF, Unit 61398, Skynet, PSB |
-| **Russia** | 32+ | FSB, SVR, GRU, Unit 26165, Alpha Group |
-| **France** | 18+ | DGSE, DGSI, DRM, GIGN, TRACFIN |
-| **Germany** | 15+ | BND, BfV, MAD, GSG 9, BKA |
-| **India** | 12+ | RAW, IB, NTRO, NIA, DRI |
-| **Australia** | 11+ | ASIS, ASIO, ASD, AFP, ACC |
-| **Canada** | 8+ | CSIS, CSE, RCMP Intelligence |
-| **SIGINT/Cyber** | 65+ | NSA, GCHQ, Unit 8200, MSS, FSB |
-| **Military Intel** | 95+ | DIA, GRU, Aman, PLA, DGSE |
-| **Surveillance Programs** | 65+ | PRISM, XKeyscore, ECHELON, Skynet |
-| **Private Intel/Tech** | 35+ | NSO Group, Palantir, Cellebrite, Black Cube |
-| **Historical/Defunct** | 45+ | KGB, Stasi, OSS, NKVD, Cheka, DINA |
-| **Special Forces** | 40+ | DEVGRU, SAS, Spetsnaz, Sayeret Matkal |
-| **Intel Alliances** | 10+ | Five/Nine/Fourteen Eyes, Egmont, Interpol |
-| **Countries/Regions** | 179 | Complete global coverage |
-| **Total Entities** | 925+ | Most comprehensive database |
+| **United States** | 68 | NSA, CSS, US Cyber Command, CIA, NCS |
+| **Israel** | 37 | Mossad, Shin Bet, Aman, Unit 8200, Unit 9900 |
+| **India** | 26 | RAW, IB, NTRO, NIA, DRI |
+| **Thailand** | 20 | ISOC, NSC, Special Branch Police, News Division, ISAB |
+| **Argentina** | 18 | AFI, SIDE, DOJ, SEFECONAR, SIGN |
+| **Bangladesh** | 16 | DGFI, NSI, National Committee for Intelligence Coordination, SSF-IB, SB |
+| **France** | 15 | DGSE, DGSI, DRM, DGSE Action Division, TRACFIN |
+| **Pakistan** | 14 | ISI, IB, FIA, NICC, AI |
+| **United Kingdom** | 14 | MI6, MI5, GCHQ, DI, JIO |
+| **Nigeria** | 13 | SSS/DSS, NIA, DIA, National Counter Terrorism Centre, DINT |
+| **Surveillance Programs (Disclosed)** | 24 | PRISM, XKeyscore, ECHELON, Carnivore, Stellar Wind |
+| **Private Intelligence Firms & Contractors** | 17 | Booz Allen Hamilton, CACI International, Leidos, ManTech International, SAIC |
+| **Tech Companies & Surveillance** | 18 | Palantir Technologies, Clearview AI, Recorded Future, Cognyte, Grayshift |
+| **Counter-Terrorism Units Worldwide** | 24 | JSOC, DEVGRU, Delta Force, ISA, 24th STS |
+| **International Organizations** | 8 | Interpol, Europol, NATO Intelligence, EU INTCEN, CTG |
+| **Countries and regions** | 196 | Afghanistan to Zimbabwe |
+| **Total entries** | 1,224 | 1,003 under countries, 221 under topics |
 
 </div>
 
@@ -55,6 +55,7 @@
 - [Afghanistan](#afghanistan)
 - [Albania](#albania)
 - [Algeria](#algeria)
+- [Andorra](#andorra)
 - [Angola](#angola)
 - [Antigua and Barbuda](#antigua-and-barbuda)
 - [Argentina](#argentina)
@@ -69,6 +70,9 @@
 - [Belarus](#belarus)
 - [Belgium](#belgium)
 - [Belize](#belize)
+- [Benin](#benin)
+- [Bhutan](#bhutan)
+- [Bolivia](#bolivia)
 - [Bosnia and Herzegovina](#bosnia-and-herzegovina)
 - [Botswana](#botswana)
 - [Brazil](#brazil)
@@ -79,10 +83,15 @@
 - [Cambodia](#cambodia)
 - [Cameroon](#cameroon)
 - [Canada](#canada) ⭐
+- [Cape Verde](#cape-verde)
+- [Central African Republic](#central-african-republic)
 - [Chad](#chad)
 - [Chile](#chile)
 - [China](#china)
 - [Colombia](#colombia)
+- [Comoros](#comoros)
+- [Congo (Democratic Republic of the)](#congo-democratic-republic-of-the)
+- [Congo (Republic of the)](#congo-republic-of-the)
 - [Costa Rica](#costa-rica)
 - [Croatia](#croatia)
 - [Cuba](#cuba)
@@ -97,20 +106,28 @@
 - [Djibouti](#djibouti)
 - [Dominica](#dominica)
 - [Dominican Republic](#dominican-republic)
+- [Ecuador](#ecuador)
 - [Egypt](#egypt)
 - [El Salvador](#el-salvador)
+- [Equatorial Guinea](#equatorial-guinea)
 - [Eritrea](#eritrea)
 - [Estonia](#estonia)
+- [Eswatini](#eswatini)
 - [Ethiopia](#ethiopia)
 - [Fiji](#fiji)
 - [Finland](#finland)
 - [France](#france)
+- [Gabon](#gabon)
+- [Gambia](#gambia)
 - [Georgia](#georgia)
 - [Germany](#germany)
 - [Ghana](#ghana)
 - [Greece](#greece)
 - [Grenada](#grenada)
 - [Guatemala](#guatemala)
+- [Guinea](#guinea)
+- [Guinea-Bissau](#guinea-bissau)
+- [Guyana](#guyana)
 - [Haiti](#haiti)
 - [Honduras](#honduras)
 - [Hong Kong](#hong-kong)
@@ -123,13 +140,14 @@
 - [Ireland](#ireland)
 - [Israel](#israel)
 - [Italy](#italy)
-- [Ivory Coast](#ivory-coast-côte-divoire)
+- [Ivory Coast (Côte d'Ivoire)](#ivory-coast-côte-divoire)
 - [Jamaica](#jamaica)
 - [Japan](#japan)
 - [Jordan](#jordan)
 - [Kazakhstan](#kazakhstan)
 - [Kenya](#kenya)
 - [Kiribati](#kiribati)
+- [Kosovo](#kosovo)
 - [Kuwait](#kuwait)
 - [Kyrgyzstan](#kyrgyzstan)
 
@@ -140,18 +158,28 @@
 - [Laos](#laos)
 - [Latvia](#latvia)
 - [Lebanon](#lebanon)
+- [Lesotho](#lesotho)
+- [Liberia](#liberia)
 - [Libya](#libya)
+- [Liechtenstein](#liechtenstein)
 - [Lithuania](#lithuania)
 - [Luxembourg](#luxembourg)
 - [Macau](#macau)
+- [Madagascar](#madagascar)
 - [Malawi](#malawi)
 - [Malaysia](#malaysia)
+- [Maldives](#maldives)
 - [Mali](#mali)
 - [Malta](#malta)
 - [Marshall Islands](#marshall-islands)
+- [Mauritania](#mauritania)
+- [Mauritius](#mauritius)
 - [Mexico](#mexico)
-- [Micronesia](#micronesia-federated-states-of)
+- [Micronesia (Federated States of)](#micronesia-federated-states-of)
+- [Moldova](#moldova)
+- [Monaco](#monaco)
 - [Mongolia](#mongolia)
+- [Montenegro](#montenegro)
 - [Morocco](#morocco)
 - [Mozambique](#mozambique)
 - [Myanmar (Burma)](#myanmar-burma)
@@ -163,12 +191,15 @@
 - [Niger](#niger)
 - [Nigeria](#nigeria)
 - [North Korea](#north-korea)
+- [North Macedonia](#north-macedonia)
 - [Norway](#norway)
 - [Oman](#oman)
 - [Pakistan](#pakistan)
 - [Palau](#palau)
+- [Palestine](#palestine)
 - [Panama](#panama)
 - [Papua New Guinea](#papua-new-guinea)
+- [Paraguay](#paraguay)
 - [Peru](#peru)
 - [Philippines](#philippines)
 - [Poland](#poland)
@@ -186,18 +217,24 @@
 - [Saint Lucia](#saint-lucia)
 - [Saint Vincent and the Grenadines](#saint-vincent-and-the-grenadines)
 - [Samoa](#samoa)
+- [San Marino](#san-marino)
 - [Saudi Arabia](#saudi-arabia)
 - [Senegal](#senegal)
 - [Serbia](#serbia)
+- [Seychelles](#seychelles)
+- [Sierra Leone](#sierra-leone)
 - [Singapore](#singapore)
 - [Slovakia](#slovakia)
+- [Slovenia](#slovenia)
 - [Solomon Islands](#solomon-islands)
 - [Somalia](#somalia)
 - [South Africa](#south-africa)
 - [South Korea](#south-korea)
+- [South Sudan](#south-sudan)
 - [Spain](#spain)
 - [Sri Lanka](#sri-lanka)
 - [Sudan](#sudan)
+- [Suriname](#suriname)
 - [Sweden](#sweden)
 - [Switzerland](#switzerland)
 - [Syria](#syria)
@@ -205,6 +242,8 @@
 - [Tajikistan](#tajikistan)
 - [Tanzania](#tanzania)
 - [Thailand](#thailand)
+- [Timor-Leste](#timor-leste)
+- [Togo](#togo)
 - [Tonga](#tonga)
 - [Trinidad and Tobago](#trinidad-and-tobago)
 - [Tunisia](#tunisia)
@@ -215,8 +254,10 @@
 - [United Arab Emirates](#united-arab-emirates)
 - [United Kingdom](#united-kingdom) ⭐
 - [United States](#united-states) ⭐
+- [Uruguay](#uruguay)
 - [Uzbekistan](#uzbekistan)
 - [Vanuatu](#vanuatu)
+- [Vatican City](#vatican-city)
 - [Venezuela](#venezuela)
 - [Vietnam](#vietnam)
 - [Yemen](#yemen)
@@ -245,6 +286,10 @@
 - **NDS** (National Directorate of Security)
   - Intelligence agency (historical)
 
+- **GDI** (General Directorate of Intelligence)
+  - د استخباراتو لوی ریاست
+  - National intelligence and security agency under the Islamic Emirate of Afghanistan
+
 ---
 
 ## Albania
@@ -263,6 +308,18 @@
 
 - **DSS** (Department of Security Services)
   - Intelligence and counterterrorism
+
+- **Central Directorate of Army Security**
+  - Direction centrale de la sécurité de l'armée
+  - Army security
+
+---
+
+## Andorra
+
+- **FIUAND** (Financial Intelligence Unit-Andorra)
+  - http://www.uifand.ad/
+  - Financial intelligence unit; Egmont Group member
 
 ---
 
@@ -295,6 +352,12 @@
   - Border security intelligence
   - Contraband interdiction
 
+- **NSC** (National Security Council)
+  - Under the Office of the Prime Minister
+
+- **CID** (Criminal Investigations Department)
+  - Under the Ministry of Legal Affairs, Public Safety, Immigration and Labour
+
 ---
 
 ## Argentina
@@ -303,12 +366,81 @@
   - https://www.argentina.gob.ar/afi
   - Intelligence operations
 
+- **SIDE** (Secretariat of Intelligence)
+  - Restored in July 2024, replaced AFI
+
+- **DOJ** (Directorate of Judicial Surveillance)
+  - Dirección de Observaciones Judiciales
+  - Judicial surveillance
+
+- **SEFECONAR** (Federal Counternarcotics Service)
+  - Servicio Federal de Lucha contra el Narcotráfico
+  - Counter-narcotics
+
+- **SIGN** (Argentine National Gendarmerie Intelligence)
+  - Inteligencia de la Gendarmería Nacional Argentina
+  - Gendarmerie intelligence
+
+- **DNIEM** (National Directorate of Strategic Military Intelligence)
+  - Dirección Nacional de Inteligencia Estratégica Militar
+  - Strategic military intelligence, Ministry of Defense
+
+- **Federal Penitentiary Service Intelligence**
+  - Inteligencia del Servicio Penitenciario Federal
+  - Prison service intelligence, Ministry of Justice
+
+- **Airport Security Police Intelligence**
+  - Inteligencia de la Policía de Seguridad Aeroportuaria
+  - Airport police intelligence, Ministry of Justice
+
+- **DNIC** (National Directorate of Criminal Intelligence)
+  - Dirección Nacional de Inteligencia Criminal
+  - Criminal intelligence, Ministry of Interior
+
+- **Argentine Federal Police Intelligence**
+  - Inteligencia de la Policía Federal Argentina
+  - Federal police intelligence
+
+- **SIPBA** (Buenos Aires Police Intelligence)
+  - Inteligencia de la Policía Bonaerense
+  - Buenos Aires police intelligence
+
+- **SIPN** (Argentine Naval Prefecture Intelligence)
+  - Inteligencia de la Prefectura Naval Argentina
+  - Naval Prefecture intelligence
+
+- **UIF** (Financial Intelligence Unit)
+  - Unidad de Inteligencia Financiera
+  - Financial intelligence, Ministry of Economy
+
+- **J-2** (Intelligence Department of the Joint General Staff of the Armed Forces)
+  - Joint military intelligence
+
+- **CRIM** (Military Intelligence Collection Center)
+  - Central de Reunión de Inteligencia Militar
+  - Military intelligence collection, under J-2
+
+- **SIE** (Army Intelligence Service)
+  - Servicio de Inteligencia del Ejército
+  - Army intelligence
+
+- **SIN** (Naval Intelligence Service)
+  - Servicio de Inteligencia Naval
+  - Naval intelligence
+
+- **SIFA** (Air Force Intelligence Service)
+  - Servicio de Inteligencia de la Fuerza Aérea
+  - Air force intelligence
+
 ---
 
 ## Armenia
 
 - **NSS** (National Security Service)
   - Intelligence operations
+
+- **FIS** (Foreign Intelligence Service)
+  - Foreign intelligence
 
 ---
 
@@ -330,6 +462,12 @@
   - https://www.oni.gov.au
   - Intelligence coordination
 
+- **DIO** (Defence Intelligence Organisation)
+  - Defence intelligence, Department of Defence
+
+- **AGO** (Australian Geospatial-Intelligence Organisation)
+  - Geospatial intelligence, Department of Defence
+
 ---
 
 ## Austria
@@ -342,12 +480,29 @@
   - https://www.bundesheer.at
   - Military intelligence
 
+- **DSN** (Directorate State Protection and Intelligence Service)
+  - https://www.dsn.gv.at
+  - Direktion Staatsschutz und Nachrichtendienst
+  - State security and intelligence, Federal Ministry of the Interior; replaced BVT on 1 December 2021
+
+- **AbwA** (Counter-Intelligence Office)
+  - Abwehramt
+  - Counterintelligence, Federal Ministry of Defence
+
 ---
 
 ## Azerbaijan
 
 - **DTX** (State Security Service)
   - Intelligence agency
+
+- **Foreign Intelligence Service**
+  - Xarici Kəşfiyyat Xidməti
+  - Foreign intelligence
+
+- **Financial Monitoring Service**
+  - Maliyyə Monitorinqi Xidməti
+  - Financial monitoring
 
 ---
 
@@ -372,6 +527,12 @@
 - **Bahamas Customs Department Intelligence**
   - Customs intelligence and border security
   - Contraband smuggling prevention
+
+- **SIB** (Security and Intelligence Branch)
+  - Security and intelligence branch (Special Branch)
+
+- **NCIA** (National Crime Intelligence Agency)
+  - Crime intelligence
 
 ---
 
@@ -402,6 +563,48 @@
 - **NSI** (National Security Intelligence)
   - Domestic intelligence
 
+- **National Committee for Intelligence Coordination**
+  - Intelligence coordination, Prime Minister's Office
+
+- **SSF-IB** (Special Security Force Intelligence Bureau)
+  - Intelligence bureau of the Special Security Force, Prime Minister's Office
+
+- **SB** (Special Branch)
+  - Police intelligence, Ministry of Home Affairs
+
+- **DB** (Detective Branch)
+  - Police detective branch, Ministry of Home Affairs
+
+- **PBI** (Police Bureau of Investigation)
+  - Police investigations, Ministry of Home Affairs
+
+- **CID** (Criminal Investigation Department)
+  - Criminal investigations, Ministry of Home Affairs
+
+- **CTTC** (Counter Terrorism and Transnational Crime)
+  - Counter-terrorism and transnational crime, Ministry of Home Affairs
+
+- **Rapid Action Battalion Intelligence Wing**
+  - Intelligence wing of the Rapid Action Battalion
+
+- **CTIB** (Counter Terrorism and Intelligence Bureau)
+  - Counter-terrorism intelligence, Ministry of Defence
+
+- **NTMC** (National Telecommunication Monitoring Centre)
+  - Telecommunications monitoring
+
+- **CIU** (Central Intelligence Unit)
+  - National Board of Revenue, Ministry of Finance
+
+- **BFIU** (Bangladesh Financial Intelligence Unit)
+  - Financial intelligence, Ministry of Finance
+
+- **Cyber Security Agency**
+  - Cyber security, Ministry of Posts, Telecommunications and Information Technology
+
+- **Anti-Corruption Commission**
+  - Anti-corruption body
+
 ---
 
 ## Barbados
@@ -426,6 +629,9 @@
   - Border security intelligence
   - Customs enforcement operations
 
+- **CID** (Criminal Investigations Department)
+  - Criminal investigations
+
 ---
 
 ## Belarus
@@ -437,7 +643,7 @@
 
 ## Belgium
 
-- **VSSE/SÄPO** (State Security Service)
+- **VSSE** (State Security Service)
   - https://www.vsse.be
   - Intelligence and security
 
@@ -475,10 +681,52 @@
 
 ---
 
+## Benin
+
+- **DSLD** (Directorate of Liaison and Documentation Services)
+  - Direction des services de liaison et de la documentation
+  - Benin's intelligence service, created around 1992
+
+- **CENTIF** (National Financial Information Processing Unit)
+  - http://www.fiub.org/
+  - Cellule Nationale de Traitement des Informations Financières du Bénin
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Bhutan
+
+- **Intelligence and Investigation Division** (Royal Bhutan Police)
+  - Described as the sole intelligence agency of Bhutan; one unit handles both investigation and intelligence
+  - The force's Investigation Bureau collects intelligence on criminal and subversive activities
+
+- **FID** (Financial Intelligence Department)
+  - https://www.rma.org.bt/fid/
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Bolivia
+
+- **National Intelligence Directorate** (Bolivian Police)
+  - Dirección Nacional de Inteligencia
+  - Intelligence directorate of the national police
+
+- **UIF** (Financial Investigations Unit)
+  - http://www.uif.gob.bo/
+  - Unidad de Investigaciones Financieras
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Bosnia and Herzegovina
 
 - **OSA** (Intelligence-Security Agency)
   - Intelligence operations
+
+- **SIPA** (State Investigation and Protection Agency)
+  - Državna Agencija za Istrage i Zaštitu
+  - State-level investigation and protection
 
 ---
 
@@ -522,6 +770,17 @@
   - https://www.gov.br/abin
   - Intelligence operations
 
+- **DPF** (Federal Police Department)
+  - Counterintelligence agency
+
+- **GSI** (Institutional Security Bureau)
+  - Gabinete de Segurança Institucional
+  - Answers to the president's office and the armed forces; coordinates some intelligence operations
+
+- **Copei** (General Coordination for Research and Investigations)
+  - Coordenação-Geral de Pesquisa e Investigação
+  - Part of the Federal Revenue Secretariat (RFB)
+
 ---
 
 ## Brunei
@@ -536,6 +795,10 @@
 - **DANS** (State Agency for National Security)
   - https://www.dans.bg
   - Intelligence and counterintelligence
+
+- **DAR** (State Intelligence Agency)
+  - Държавна агенция „Разузнаване“
+  - Overseas intelligence gathering, under the Council of Ministers
 
 ---
 
@@ -673,6 +936,49 @@
   - https://www.canada.ca/en/security-intelligence-service.html
   - Intelligence, counterintelligence
 
+- **Canadian Forces Intelligence Command**
+  - Military intelligence, Department of National Defence
+
+- **Canadian Forces National Counter-Intelligence Unit**
+  - Military counterintelligence, operated by the Canadian Forces Military Police Group
+
+- **Joint Task Force X**
+  - Under Canadian Forces Intelligence Command
+
+- **CISC** (Criminal Intelligence Service Canada)
+  - Criminal intelligence
+
+- **FINTRAC** (Financial Transactions and Reports Analysis Centre of Canada)
+  - Financial intelligence
+
+- **GAC Bureau of Intelligence Analysis and Security and Bureau of Economic Intelligence**
+  - Global Affairs Canada intelligence bureaus
+
+- **RCMP Intelligence Division**
+  - Royal Canadian Mounted Police intelligence
+
+- **CBSA Immigration Intelligence**
+  - Canada Border Services Agency immigration intelligence
+
+---
+
+## Cape Verde
+
+- **SIR** (Information Service of the Republic)
+  - Serviço de Informações da República
+  - State intelligence service; its head is named by the government
+
+- **UIF** (Financial Intelligence Unit)
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Central African Republic
+
+- **BND** (National Documentation Bureau)
+  - Bureau national de la documentation
+  - State intelligence service, created in 2008 and attached to the President's office
+
 ---
 
 ## Chad
@@ -755,6 +1061,15 @@
 - **MPS** (Ministry of Public Security)
   - Domestic law enforcement, surveillance
 
+- **ID** (International Department)
+  - Under the Central Committee of the Chinese Communist Party
+
+- **JSDCMC** (Joint Staff Department of the Central Military Commission)
+  - People's Liberation Army joint staff
+
+- **IBJSD** (Intelligence Bureau of the Joint Staff Department)
+  - Military intelligence bureau of the Joint Staff Department
+
 ---
 
 ## Colombia
@@ -763,6 +1078,45 @@
   - https://www.dni.gov.co
   - Intelligence coordination
   - National security intelligence
+
+---
+
+## Comoros
+
+- **DNDPE** (National Directorate of Documentation and State Protection)
+  - Direction nationale de la documentation et de la protection de l'État
+  - National intelligence service
+
+---
+
+## Congo (Democratic Republic of the)
+
+- **ANR** (National Intelligence Agency)
+  - National intelligence
+
+- **General Staff of Military Intelligence**
+  - Military intelligence (formerly DEMIAP)
+
+---
+
+## Congo (Republic of the)
+
+- **CNS** (National Security Council)
+  - Conseil national de sécurité
+  - Sits above all the country's civilian and military services, with an internal security and an external security branch
+
+- **DGST** (Directorate-General of Territorial Surveillance)
+  - Direction générale de la surveillance du territoire
+  - Intelligence service
+
+- **DGSE** (Directorate-General of State Security)
+  - Direction Générale de la Sécurité d'État
+  - Described as a secret police organization
+
+- **ANIF** (National Financial Investigation Agency)
+  - http://www.anif.cg/
+  - Agence Nationale d'Investigation Financière
+  - Financial intelligence unit; Egmont Group member
 
 ---
 
@@ -806,6 +1160,10 @@
   - https://www.soa.hr
   - Intelligence operations
 
+- **VSOA** (Military Security and Intelligence Agency)
+  - Vojna sigurnosno-obavještajna agencija
+  - Military intelligence
+
 ---
 
 ## Cuba
@@ -835,6 +1193,10 @@
   - https://www.uzsi.cz
   - Foreign intelligence
 
+- **VZ** (Military Intelligence)
+  - Vojenské zpravodajství
+  - Military intelligence, Ministry of Defence
+
 ---
 
 ## Denmark
@@ -846,6 +1208,10 @@
 - **FE** (Defence Intelligence Service)
   - https://fe-ddis.dk
   - Military intelligence
+
+- **EFR** (Army Intelligence Center)
+  - Efterretningsregimentet
+  - Army intelligence
 
 ---
 
@@ -941,6 +1307,24 @@
 
 ---
 
+## Ecuador
+
+- **CNI** (National Intelligence Centre)
+  - Centro Nacional de Inteligencia
+  - Leads the national intelligence system, with the rank of a ministry; based in Quito
+  - New name of the Strategic Intelligence Centre (CIES), which was created in September 2018
+
+- **SENAIN** (National Intelligence Secretariat)
+  - Secretaría Nacional de Inteligencia
+  - Historical: principal intelligence agency from September 2009 until it was shut down in March 2018
+
+- **UAFE** (Financial and Economic Analysis Unit)
+  - http://www.uafe.gob.ec/
+  - Unidad de Análisis Financiero y Económico del Ecuador
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Egypt
 
 - **GIS** (General Intelligence Service)
@@ -948,6 +1332,14 @@
 
 - **SSIS** (State Security Investigations Service)
   - Domestic security
+
+- **OMIR** (Office of Military Intelligence and Reconnaissance)
+  - Idarat al-Mukhabarat al-Harbyya wa al-Istitla
+  - Military intelligence and reconnaissance
+
+- **NSS** (National Security Sector, also called Homeland Security)
+  - Al-amn al-Watani
+  - Main domestic security agency; replaced SSIS
 
 ---
 
@@ -981,6 +1373,15 @@
 - **División de Investigación Criminal Intelligence**
   - Criminal investigation intelligence
   - Gang intelligence operations (MS-13, Barrio 18)
+
+---
+
+## Equatorial Guinea
+
+- **ANIF** (National Financial Investigation Agency)
+  - https://www.anif.gq/
+  - Agencia Nacional de Investigación Financiera
+  - Financial intelligence unit; Egmont Group member
 
 ---
 
@@ -1024,12 +1425,32 @@
   - https://www.kapo.ee
   - Domestic intelligence
 
+- **VLA** (Estonian Foreign Intelligence Service)
+  - Välisluureamet
+  - Foreign intelligence
+
+- **Military Intelligence Centre of the Estonian Defence Forces**
+  - Kaitseväe luurekeskus
+  - Military intelligence
+
+---
+
+## Eswatini
+
+- **EFIC** (Eswatini Financial Intelligence Centre)
+  - https://www.efic.org.sz/
+  - Financial intelligence unit; Egmont Group member
+
 ---
 
 ## Ethiopia
 
 - **NISA** (National Intelligence and Security Service)
   - Intelligence agency
+
+- **INSA** (Information Network Security Agency)
+  - የመረጃ መረብ ደህንነት አስተዳደር
+  - Information network security
 
 ---
 
@@ -1045,6 +1466,14 @@
 - **SUPO** (Finnish Security Intelligence Service)
   - https://www.supo.fi
   - Domestic security
+
+- **PVTIEDL** (Finnish Defence Intelligence Agency)
+  - Puolustusvoimien tiedustelulaitos / Försvarsmaktens underrättelsetjänst
+  - Military intelligence, Ministry of Defence
+
+- **PE TIEDOS** (Defence Command Intelligence Division)
+  - Pääesikunnan tiedusteluosasto / Huvudstabens underrättelseavdelning
+  - Intelligence division of the Defence Command
 
 ---
 
@@ -1074,9 +1503,64 @@
 - **GIC** (Intelligence Coordination Group)
   - Inter-agency intelligence coordination
 
+- **CNRLT** (National Intelligence and Counter-Terrorism Coordination)
+  - Coordination nationale du renseignement et de la lutte contre le terrorisme
+  - Coordination under the President of France
+
+- **DNRT** (National Directorate of Territorial Intelligence)
+  - Direction nationale du renseignement territorial
+  - National Police, Central Directorate of Public Security
+
+- **DCPJ** (Central Directorate of the Judicial Police)
+  - Direction centrale de la Police judiciaire
+  - Organised crime intelligence
+
+- **SDAT** (Anti-Terrorist Sub-Directorate)
+  - Sous-direction anti-terroriste
+  - Part of the Central Directorate of the Judicial Police
+
+- **DRSD** (Directorate of Intelligence and Security of Defence)
+  - Direction du Renseignement et de la Sécurité de la Défense
+  - Ministry of Defence
+
+- **DNRED** (National Directorate of Customs Intelligence and Investigations)
+  - Direction Nationale du Renseignement et des Enquêtes Douanières
+  - Customs intelligence, Ministry of Finance
+
 ### Historical
 - **SDECE** - 1944-1982, predecessor to DGSE
 - **DST** - Domestic security, merged into DGSI
+
+---
+
+## Gabon
+
+- **DGSS** (Directorate-General of Special Services)
+  - Direction générale des services spéciaux de la Garde républicaine
+  - Intelligence service of the Republican Guard
+
+- **DGCISM** (Directorate-General of Counter-Interference and Military Security)
+  - Direction générale des contre-ingérences et de la sécurité militaire, also called "B2"
+  - Military security and counter-interference service
+
+- **DGDI** (Directorate-General of Documentation and Immigration)
+  - Direction générale de la documentation et de l'immigration, formerly CEDOC
+  - Domestic intelligence service
+
+- **DGR** (Directorate-General of Research)
+  - Direction générale des recherches
+  - Intelligence service
+
+- **ANIF** (National Agency for Financial Investigation)
+  - http://www.anif.ga/
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Gambia
+
+- **SIS** (State Intelligence Services)
+  - State intelligence
 
 ---
 
@@ -1084,6 +1568,13 @@
 
 - **SSG** (State Security Service)
   - Intelligence and counterintelligence
+
+- **GIS** (Georgian Intelligence Service)
+  - საქართველოს დაზვერვის სამსახური
+  - Intelligence service
+
+- **Military Intelligence Department**
+  - Georgian Armed Forces military intelligence
 
 ---
 
@@ -1107,6 +1598,18 @@
 - **ZKA** (Customs Investigation Bureau)
   - Customs intelligence and investigations
 
+- **BSI** (Federal Office for Information Security)
+  - Bundesamt für Sicherheit in der Informationstechnik
+  - Information security, Federal Ministry of the Interior
+
+- **IKTZ** (Center for Information and Communication Technology)
+  - Zentrum für Informations- und Kommunikationstechnik
+  - Part of the Federal Police
+
+- **LfV** (State Offices for the Protection of the Constitution)
+  - Landesamt für Verfassungsschutz
+  - One semi-independent office in every German state, under the state interior ministry
+
 ### Historical
 - **Stasi** (East Germany) - 1950-1990, Ministry for State Security
 - **Gestapo** (Nazi Germany) - Secret state police
@@ -1129,6 +1632,9 @@
 - **EYP** (National Intelligence Service)
   - https://www.nis.gr
   - Intelligence and security
+
+- **E Division** (Intelligence Division)
+  - Hellenic National Defence General Staff
 
 ---
 
@@ -1186,6 +1692,35 @@
   - https://www.pnc.gob.gt
   - Specialized criminal investigation division
   - Organized crime intelligence
+
+---
+
+## Guinea
+
+- **Internal Intelligence** (National Police)
+  - Renseignements Intérieurs, Police Nationale
+  - Collects and analyses strategic information for the security of the state
+
+- **DGSIE**
+  - Presidential intelligence service built from scratch under President Alpha Condé; its creation was announced for January 2012
+
+---
+
+## Guinea-Bissau
+
+- **SIS** (Security Information Services)
+  - Serviços de Informações de Segurança
+  - State intelligence service
+
+---
+
+## Guyana
+
+- **NISA** (National Intelligence and Security Agency)
+  - National intelligence and security
+
+- **FIU** (Financial Intelligence Unit)
+  - Financial intelligence
 
 ---
 
@@ -1250,6 +1785,9 @@
 - **HKPF National Security Department**
   - National security enforcement
 
+- **OSNS** (Office for Safeguarding National Security of the CPG in the HKSAR)
+  - Central People's Government national security office in Hong Kong
+
 ---
 
 ## Hungary
@@ -1262,12 +1800,34 @@
   - https://www.kormany.hu
   - Foreign intelligence
 
+- **TEK** (Counter Terrorism Centre)
+  - Terrorelhárítási Központ
+  - Counter-terrorism
+
+- **NBSZ** (Special Service for National Security)
+  - Nemzetbiztonsági Szakszolgálat
+
+- **NIK** (National Information Center)
+  - Nemzeti Információs Központ
+
+- **KNBSZ** (Military National Security Service)
+  - Katonai Nemzetbiztonsági Szolgálat
+  - Military national security
+
 ---
 
 ## Iceland
 
 - **NSIS** (National Security and Intelligence Service)
   - Intelligence operations
+
+- **GRLS** (National Police Commissioner's Analysis Unit)
+  - Greiningardeild Ríkislögreglustjóra
+  - Analysis unit of the National Police Commissioner
+
+- **GVMSÍ** (Icelandic Defense Agency's Analysis Unit)
+  - Greiningardeild Varnarmálastofnunar Íslands
+  - Analysis unit of the Icelandic Defense Agency
 
 ---
 
@@ -1291,6 +1851,69 @@
   - https://www.dri.nic.in
   - Customs and smuggling intelligence
 
+- **CBI** (Central Bureau of Investigation)
+  - Criminal intelligence, Ministry of Home Affairs
+
+- **NCB** (Narcotics Control Bureau)
+  - Narcotics intelligence, Ministry of Home Affairs
+
+- **I4C** (Indian Cyber Crime Coordination Centre)
+  - Cyber crime coordination, Ministry of Home Affairs
+
+- **DIA** (Defence Intelligence Agency)
+  - Military intelligence, Ministry of Defence
+
+- **Directorate of Military Intelligence**
+  - Military intelligence, Ministry of Defence
+
+- **Directorate of Air Intelligence**
+  - Air force intelligence, Ministry of Defence
+
+- **Directorate of Naval Intelligence**
+  - Naval intelligence, Ministry of Defence
+
+- **JCB** (Joint Cipher Bureau)
+  - Signals intelligence, Ministry of Defence
+
+- **Signals Intelligence Directorate**
+  - Signals intelligence, Ministry of Defence
+
+- **Central Monitoring Organisation**
+  - Monitoring, Ministry of Defence
+
+- **Economic Intelligence Council**
+  - Economic intelligence, Ministry of Finance
+
+- **Central Economic Intelligence Bureau**
+  - Economic intelligence, Ministry of Finance
+
+- **ED** (Enforcement Directorate)
+  - Economic intelligence, Ministry of Finance
+
+- **CBN** (Central Bureau of Narcotics)
+  - Narcotics control, Ministry of Finance
+
+- **Directorate General of Income Tax Investigation**
+  - Income tax investigation, Ministry of Finance
+
+- **FIU** (Financial Intelligence Unit)
+  - Financial intelligence, Ministry of Finance
+
+- **Directorate of Income Tax Intelligence and Criminal Investigation**
+  - Income tax intelligence, Ministry of Finance
+
+- **Directorate General of GST Intelligence**
+  - Goods and services tax intelligence, Ministry of Finance
+
+- **TERM** (Telecom Enforcement Resource and Monitoring)
+  - Telecom monitoring, Ministry of Communications
+
+- **National Cyber Coordination Centre**
+  - Cybersecurity, Ministry of Electronics and Information Technology
+
+- **All India Radio Monitoring Service**
+  - Radio monitoring, Ministry of Information and Broadcasting
+
 ---
 
 ## Indonesia
@@ -1298,6 +1921,50 @@
 - **BIN** (State Intelligence Agency)
   - https://www.bin.go.id
   - Intelligence and security
+
+- **BAIS** (Indonesian Strategic Intelligence Agency)
+  - Badan Intelijen Strategis Tentara Nasional Indonesia
+  - Military intelligence
+
+- **PUSINTELAD** (Indonesian Army Intelligence Centre)
+  - Pusat Intelijen Tentara Nasional Indonesia Angkatan Darat
+  - Army intelligence
+
+- **BSSN** (National Cyber and Crypto Agency)
+  - Badan Siber dan Sandi Negara
+  - Signals intelligence
+
+- **Deputy Attorney General on Intelligence**
+  - Jaksa Agung Muda Bidang Intelijen Kejaksaan Agung
+  - Criminal intelligence, under the Attorney General's Office
+
+- **Directorate of Immigration Intelligence**
+  - Direktorat Intelijen Imigrasi
+  - Immigration intelligence
+
+- **National Narcotics Agency Intelligence Section**
+  - Seksi Intelijen Badan Narkotika Nasional
+  - Narcotics intelligence
+
+- **Indonesian National Police Intelligence and Security Agency**
+  - Badan Intelijen dan Keamanan Kepolisian Negara Republik Indonesia
+  - Police intelligence
+
+- **Directorate of Tax Intelligence**
+  - Direktorat Intelijen Perpajakan Direktorat Jenderal Pajak
+  - Tax intelligence
+
+- **Customs and Excise Sub-Directorate of Intelligence**
+  - Sub-Direktorat Intelijen Direktorat Jenderal Bea Cukai
+  - Customs intelligence
+
+- **PPATK** (Indonesian Financial Transaction Reports and Analysis Center)
+  - Pusat Pelaporan dan Analisis Transaksi Keuangan
+  - Financial intelligence
+
+- **KPK** (Corruption Eradication Commission)
+  - Komisi Pemberantasan Korupsi
+  - Anti-corruption body
 
 ---
 
@@ -1308,6 +1975,18 @@
 
 - **IRGC Intelligence Organization**
   - Revolutionary Guard intelligence
+
+- **Council for Intelligence Coordination**
+  - Intelligence coordination
+
+- **SAHEFAJA** (Intelligence Protection Organization of Iranian Army)
+  - Intelligence protection organization of the Army
+
+- **SAHEFASA** (Intelligence Protection Organization of IRGC)
+  - Intelligence protection organization of the Islamic Revolutionary Guard Corps
+
+- **Intelligence Organization of FARAJA**
+  - Intelligence arm of FARAJA
 
 ---
 
@@ -1322,6 +2001,24 @@
   - Kurdistan Regional Government intelligence
   - KRG security operations
 
+- **CTS** (Counter Terrorism Service)
+  - Counter-terrorism, Prime Minister's Office
+
+- **FIC** (Falcons Intelligence Cell)
+  - Intelligence cell, Prime Minister's Office
+
+- **INSS** (Iraqi National Security Service)
+  - National security, Prime Minister's Office
+
+- **DGIS** (Directorate-General for Intelligence and Security)
+  - Ministry of Defence
+
+- **DMI** (Directorate of Military Intelligence)
+  - Military intelligence, Ministry of Defence
+
+- **FIIA** (Federal Intelligence and Investigations Agency)
+  - Intelligence and investigations, Ministry of Interior
+
 ---
 
 ## Ireland
@@ -1335,6 +2032,18 @@
   - https://www.garda.ie
   - Police intelligence unit
   - National security investigations
+
+- **CIS Corps SIGINT Section** (Communications and Information Services Corps)
+  - Signals intelligence, Defence Forces
+
+- **CSB** (Crime & Security Branch)
+  - Garda Síochána police intelligence
+
+- **NSU** (National Surveillance Unit)
+  - Surveillance unit, Garda Crime & Security Branch
+
+- **FIU** (Financial Intelligence Unit)
+  - Garda Síochána financial intelligence
 
 ---
 
@@ -1519,6 +2228,14 @@
   - https://www.gdf.gov.it
   - Financial crimes and tax intelligence
 
+- **DIS** (Department of Information for Security)
+  - Dipartimento delle Informazioni per la Sicurezza
+  - Department over AISI and AISE
+
+- **CII** (Joint Intelligence Center)
+  - Centro Intelligence Interforze
+  - Military intelligence
+
 ---
 
 ## Ivory Coast (Côte d'Ivoire)
@@ -1604,6 +2321,24 @@
 - **JCG Intelligence** (Japan Coast Guard Intelligence)
   - Maritime intelligence and security
 
+- **NIC** (National Intelligence Council)
+  - Forum of the prime minister and Cabinet for intelligence policy; governs the National Intelligence Bureau
+
+- **NIB** (National Intelligence Bureau)
+  - Established on 31 July 2026; replaced CIRO as the primary intelligence agency
+
+- **DIH** (Defense Intelligence Headquarters)
+  - Military intelligence, Ministry of Defense
+
+- **IWC** (Information Warfare Command)
+  - Ministry of Defense
+
+- **NPASB** (National Police Agency Security Bureau)
+  - Security bureau of the National Police Agency
+
+- **PSB** (Public Security Bureau)
+  - Tokyo Metropolitan Police Department
+
 ---
 
 ## Jordan
@@ -1621,6 +2356,9 @@
   - https://www.knb.gov.kz
   - Intelligence and security
 
+- **Foreign Intelligence Service**
+  - Foreign intelligence service of the National Security Committee (KNB)
+
 ---
 
 ## Kenya
@@ -1629,6 +2367,12 @@
   - https://www.nis.go.ke
   - Intelligence and security
   - Counter-terrorism operations
+
+- **DCI** (Directorate of Criminal Investigation)
+  - Criminal investigation
+
+- **MI** (Military Intelligence)
+  - Military intelligence
 
 ---
 
@@ -1653,6 +2397,14 @@
 - **Immigration Intelligence Operations**
   - Immigration security and border control
   - People movement monitoring across atolls
+
+---
+
+## Kosovo
+
+- **AKI** (Kosovo Intelligence Agency)
+  - Agjencia e Kosovës për Inteligjencë
+  - Also abbreviated KIA; intelligence agency
 
 ---
 
@@ -1723,6 +2475,28 @@
 - **ISF Intelligence Branch**
   - Internal Security Forces intelligence
 
+- **Lebanese State Security**
+  - State security
+
+---
+
+## Lesotho
+
+- **LNSS** (Lesotho National Security Service)
+  - Intelligence service under the Ministry of Defence and National Security, in its modern form since the National Security Services Act of 1998
+  - Its Director General is appointed by the Prime Minister
+
+- **FIU** (Financial Intelligence Unit of Lesotho)
+  - https://fiu.org.ls/
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Liberia
+
+- **National Security Agency**
+  - National security
+
 ---
 
 ## Libya
@@ -1732,11 +2506,26 @@
 
 ---
 
+## Liechtenstein
+
+- **National Police** (Landespolizei)
+  - Landespolizei des Fürstentums Liechtenstein
+  - National police; its Criminal Investigation division includes a Crime Intelligence Unit
+
+- **FIU** (Financial Intelligence Unit Liechtenstein)
+  - http://www.fiu.li/index.php/en/
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Lithuania
 
 - **VSD** (State Security Department)
   - https://www.vsd.lt
   - Intelligence and security
+
+- **AOTD** (Second Investigation Department)
+  - Antrasis operatyvinių tarnybų departamentas
 
 ---
 
@@ -1753,6 +2542,13 @@
 
 - **CPSP** (Security Police Coordination Office)
   - Security coordination
+
+---
+
+## Madagascar
+
+- **CIS** (Central Intelligence Service)
+  - Central intelligence
 
 ---
 
@@ -1807,6 +2603,20 @@
 
 ---
 
+## Maldives
+
+- **Defence Intelligence Service** (Maldives National Defence Force)
+  - Military intelligence service of the MNDF, led by a Director General
+
+- **Directorate of Intelligence** (Maldives Police Service)
+  - Intelligence directorate of the national police
+
+- **MMA-FIU** (Financial Intelligence Unit Maldives)
+  - https://www.mma.gov.mv/#/fiu
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Mali
 
 - **Direction Générale de la Sécurité d'État** (DGSE)
@@ -1849,6 +2659,10 @@
   - Smuggling interdiction (weapons, drugs, cigarettes)
   - Trans-Saharan trafficking routes monitoring
 
+- **ANSE** (National State Security Agency)
+  - Agence nationale de la sécurité de l'État
+  - Replaced the former DGSE in 2021
+
 ---
 
 ## Malta
@@ -1882,10 +2696,53 @@
 
 ---
 
+## Mauritania
+
+- **DGSED** (Directorate-General of External Security and Documentation)
+  - Direction générale de la sécurité extérieure et de la documentation
+  - Intelligence service created in 2001 and attached to the President's cabinet; covers internal and external threats to the state
+
+- **DSE** (State Security Directorate)
+  - Direction de la sûreté de l'État
+  - State security and intelligence service
+
+---
+
+## Mauritius
+
+- **NSS** (National Security Service)
+  - Part of the Mauritius Police Force, responsible for national security
+  - Formerly the National Intelligence Unit (NIU) and State Security Service (SSS); the Special Branch under British rule
+
+- **FIU-Mauritius** (Financial Intelligence Unit Mauritius)
+  - http://www.fiumauritius.org/English/Pages/default.aspx
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Mexico
 
 - **CNI** (National Intelligence Center)
   - Intelligence coordination
+
+- **CENAPI** (Crime-Combat Planning, Analysis and Information Center)
+  - Centro de Planeación, Análisis e Información para el Combate a la Delincuencia
+  - Under the Attorney General of Mexico
+
+- **SEIDO** (Assistant Attorney General's Office for Special Investigations on Organized Crime)
+  - Organized crime investigations, under the Attorney General of Mexico
+
+- **SEDENA S-2** (2nd Section of the National Defense Intelligence Staff)
+  - Sección 2da: Inteligencia del Estado Mayor
+  - Military intelligence, Secretariat of National Defense
+
+- **Military Intelligence** (Secretariat of National Defense)
+  - Inteligencia Militar, SEDENA
+  - Army and air force intelligence
+
+- **Naval Intelligence** (Mexican Navy)
+  - Inteligencia Naval, SEMAR
+  - Naval intelligence
 
 ---
 
@@ -1913,10 +2770,36 @@
 
 ---
 
+## Moldova
+
+- **SIS** (Information and Security Service)
+  - Information and security
+
+- **SPPS** (State Protection and Guard Service)
+  - State protection and guard
+
+---
+
+## Monaco
+
+- **AMSF** (Monegasque Financial Security Authority)
+  - https://www.siccfin.mc/
+  - Autorité Monégasque de Sécurité Financière
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Mongolia
 
 - **GIA** (General Intelligence Agency)
   - Intelligence operations
+
+---
+
+## Montenegro
+
+- **ANB** (National Security Agency)
+  - National security
 
 ---
 
@@ -1931,6 +2814,12 @@
   - https://www.bcij.ma
   - Counter-terrorism
   - Judicial investigations
+
+- **Deuxième Bureau**
+  - Military secret service
+
+- **DGED** (Directorate of Research and Documentation)
+  - Direction Generale pour l'Etude et la Documentation
 
 ---
 
@@ -1973,6 +2862,16 @@
 - **DDSI** (Directorate of Defence Services Intelligence)
   - Military intelligence
 
+- **OCMSA** (Office of the Chief of Military Security Affairs)
+  - Military intelligence of the Myanmar Armed Forces
+  - Successor to DDSI, which was disbanded in 2004
+
+- **BSI** (Bureau of Special Investigation)
+  - Special investigations
+
+- **SID** (Special Intelligence Department)
+  - Special intelligence
+
 ---
 
 ## Namibia
@@ -2014,6 +2913,9 @@
 - **NIA** (National Investigation Department)
   - Intelligence agency
 
+- **DMI** (Directorate of Military Intelligence)
+  - Military intelligence
+
 ---
 
 ## Netherlands
@@ -2026,6 +2928,24 @@
   - https://www.defensie.nl/organisatie/mivd
   - Military intelligence
 
+- **JSCU** (Joint Sigint Cyber Unit)
+  - Signals intelligence and cyber unit
+
+- **NCTV** (National Coordinator for Counterterrorism and Security)
+  - Nationaal Coördinator Terrorismebestrijding en Veiligheid
+  - Counter-terrorism and security coordination
+
+- **KMar-TCI** (Royal Marechaussee Team Criminal Intelligence)
+  - Koninklijke Marechaussee
+  - Criminal intelligence team of the Royal Marechaussee
+
+- **FIOD** (Fiscal Information and Investigation Service)
+  - Fiscale Inlichtingen en Opsporingsdienst
+  - Fiscal intelligence and investigation
+
+- **FIOD-TCI** (FIOD Team Criminal Intelligence)
+  - Criminal intelligence team of the FIOD
+
 ---
 
 ## New Zealand
@@ -2037,6 +2957,9 @@
 - **GCSB** (Government Communications Security Bureau)
   - https://www.gcsb.govt.nz
   - SIGINT, cyber operations
+
+- **National Assessments Bureau**
+  - Assessments
 
 ---
 
@@ -2127,6 +3050,36 @@
   - Military intelligence
   - Defense intelligence operations
 
+- **National Counter Terrorism Centre**
+  - Counter-terrorism, Office of the National Security Adviser
+
+- **DINT** (Directorate of Intelligence, National Counter Terrorism Centre)
+  - Intelligence directorate of the National Counter Terrorism Centre
+
+- **Intelligence Fusion Centre**
+  - Office of the National Security Adviser
+
+- **DSA** (Defence Space Administration)
+  - Geospatial intelligence gathering and analysis, Ministry of Defence
+
+- **NAIC** (Nigerian Army Intelligence Corps)
+  - Army intelligence
+
+- **DNI** (Directorate of Naval Intelligence)
+  - Maritime intelligence for the Navy
+
+- **DAI** (Directorate of Air Intelligence)
+  - Aerial intelligence, surveillance and reconnaissance for the Air Force
+
+- **NDLEA Directorate of Intelligence**
+  - Intelligence directorate of the National Drug Law Enforcement Agency
+
+- **NFIU** (Nigerian Financial Intelligence Unit)
+  - Financial and economic crime intelligence gathering and analysis
+
+- **FID** (Force Intelligence Department)
+  - Intelligence gathering, analysis and dissemination for the Nigeria Police Force
+
 ---
 
 ## North Korea
@@ -2136,6 +3089,25 @@
 
 - **MSS** (Ministry of State Security)
   - Domestic counterintelligence
+
+- **NIA** (National Intelligence Agency)
+  - Secret police agency, formerly known as the Ministry of State Security
+
+---
+
+## North Macedonia
+
+- **Administration for Security and Counterintelligence**
+  - Uprava za bezbednost i kontrarazuznavanje
+  - Police agency
+
+- **IA** (Intelligence Agency)
+  - Agencija za Razuznavanje
+  - Civilian agency
+
+- **Military Service for Security and Intelligence**
+  - Voena služba za razuznuvanje i bezbednost
+  - Military agency
 
 ---
 
@@ -2148,6 +3120,13 @@
 - **E-tjenesten** (Intelligence Service)
   - https://www.etjenesten.no
   - Military intelligence
+
+- **NSM** (National Security Authority)
+  - Nasjonal sikkerhetsmyndighet
+
+- **FOST** (Norwegian Defence Security Service)
+  - Forsvarets sikkerhetstjeneste
+  - Defence security
 
 ---
 
@@ -2168,6 +3147,9 @@
 - **Customs and Border Intelligence**
   - Border security
 
+- **Palace Office**
+  - Foreign intelligence
+
 ---
 
 ## Pakistan
@@ -2181,6 +3163,39 @@
 - **FIA** (Federal Investigation Agency)
   - https://www.fia.gov.pk
   - Federal law enforcement and intelligence
+
+- **NICC** (National Intelligence Coordination Committee)
+  - Intelligence coordination
+
+- **AI** (Air Intelligence)
+  - Defence intelligence
+
+- **MI** (Military Intelligence)
+  - Defence intelligence
+
+- **NI** (Naval Intelligence)
+  - Defence intelligence
+
+- **NACTA** (National Counter Terrorism Authority)
+  - Counter-terrorism
+
+- **CTD** (Counter Terrorism Department)
+  - Counter-terrorism
+
+- **Special Branch**
+  - Internal intelligence
+
+- **DGII** (Directorate-General of Intelligence and Investigation)
+  - Intelligence arm of the Federal Board of Revenue
+
+- **FMU** (Financial Monitoring Unit)
+  - Financial intelligence
+
+- **NAB** (National Accountability Bureau)
+  - Anti-corruption body
+
+- **ANF** (Anti-Narcotics Force)
+  - Counter-narcotics
 
 ---
 
@@ -2205,6 +3220,26 @@
 - **Immigration Intelligence Section**
   - Immigration security and border control
   - People movement monitoring and screening
+
+---
+
+## Palestine
+
+- **GIS** (General Intelligence Service)
+  - جهاز المخابرات العامة
+  - Under the Office of the President
+
+- **PSS** (Palestinian Security Services)
+  - الأجهزة الأمنية الفلسطينية
+  - Security services under the Ministry of Interior
+
+- **NSF** (Palestinian National Security Forces)
+  - قوات الامن الوطني الفلسطيني
+  - Part of the Palestinian Security Services
+
+- **MI** (Palestinian Military Intelligence Service)
+  - الاستخبارات العسكرية
+  - Military intelligence, part of the National Security Forces
 
 ---
 
@@ -2239,12 +3274,72 @@
   - Counter-narcotics intelligence
   - Drug cartel monitoring and operations
 
+- **DNIP** (National Police Intelligence Directorate)
+  - Dirección Nacional de Inteligencia Policial
+  - Police intelligence
+
+- **DGAIE** (General Directorate of Analysis and Strategic Intelligence)
+  - Dirección General de Análisis e Inteligencia Estratégica
+  - Analysis and strategic intelligence
+
 ---
 
 ## Papua New Guinea
 
 - **PNGDF Intelligence**
   - Military intelligence
+
+- **NIO** (National Intelligence Organization)
+  - National intelligence
+
+---
+
+## Paraguay
+
+- **SNI** (National Intelligence Secretariat)
+  - Secretaría Nacional de Inteligencia
+  - Member of the National Intelligence System created by Law 5241/2014
+
+- **CNI** (National Intelligence Council)
+  - Consejo Nacional de Inteligencia
+  - Collegiate body that guides and coordinates intelligence and counter-intelligence
+
+- **SINAI** (National Intelligence System)
+  - Sistema Nacional de Inteligencia
+  - Structure created by Law 5241/2014 to coordinate intelligence and counter-intelligence under the President
+
+- **DGIP** (General Directorate of Police Intelligence)
+  - Dirección General de Inteligencia Policial
+  - Police intelligence
+
+- **DIMI** (Intelligence Directorate of the Ministry of the Interior)
+  - Dirección de Inteligencia del Ministerio del Interior
+  - Interior ministry intelligence
+
+- **Strategic Intelligence Directorate** (Ministry of National Defence)
+  - Dirección de Inteligencia Estratégica del Ministerio de Defensa Nacional
+  - Defence ministry strategic intelligence
+
+- **General Directorate of Intelligence of the Military Forces**
+  - Dirección General de Inteligencia de las Fuerzas Militares
+  - Military intelligence
+
+- **SENAD Intelligence Directorate** (National Anti-Drug Secretariat)
+  - Dirección de Inteligencia de la Secretaría Nacional Antidrogas
+  - Counter-narcotics intelligence
+
+- **UAF-SEPRELAD** (Financial Intelligence Unit Paraguay)
+  - https://www.seprelad.gov.py/
+  - Secretaría de Prevención de Lavado de Dinero o Bienes
+  - Financial intelligence unit; Egmont Group member
+
+- **Technical Division for the Repression of Communism**
+  - División Técnica de Represión del Comunismo
+  - Historical secret police organization
+
+- **DIPC** (Police Investigations Department)
+  - Departamento de Investigaciones de la Policía
+  - Historical secret police organization
 
 ---
 
@@ -2284,6 +3379,18 @@
   - https://www.aw.gov.pl
   - Foreign intelligence
 
+- **SWW** (Military Intelligence Service)
+  - Służba Wywiadu Wojskowego
+  - Military intelligence
+
+- **SKW** (Military Counter-intelligence Service)
+  - Służba Kontrwywiadu Wojskowego
+  - Military counterintelligence
+
+- **Operations and Investigations Directorate of the Border Guard Headquarters**
+  - Zarząd Operacyjno-Śledczy Komendy Głównej Straży Granicznej
+  - Border Guard operations and investigations
+
 ---
 
 ## Portugal
@@ -2295,6 +3402,14 @@
 - **SIED** (Strategic Defense Intelligence Service)
   - https://www.emgfa.pt
   - Military intelligence
+
+- **SIRP** (Intelligence System of the Portuguese Republic)
+  - Sistema de Informações da República Portuguesa
+  - System over SIS and SIED
+
+- **CISMIL** (Military Intelligence and Security Service)
+  - Centro de Informações e Segurança Militares
+  - Military intelligence and security
 
 ---
 
@@ -2324,11 +3439,23 @@
 
 - **SRI** (Romanian Intelligence Service)
   - https://www.sri.ro
-  - Foreign intelligence
+  - Domestic intelligence
 
 - **SIE** (Foreign Intelligence Service)
   - https://www.sie.ro
   - External intelligence
+
+- **STS** (Special Telecommunication Service)
+  - Serviciul de Telecomunicații Speciale
+  - Special telecommunications
+
+- **DGIA** (General Directorate for Defense Intelligence)
+  - Direcția Generală de Informații a Apărării
+  - Defence intelligence, Ministry of National Defence
+
+- **DGPI** (General Directorate for Internal Security)
+  - Direcția Generală de Protecție Internă
+  - Internal security, Ministry of Internal Affairs
 
 ---
 
@@ -2347,6 +3474,15 @@
 
 - **FSO** (Federal Protective Service)
   - Protection of Russian officials
+
+- **GUSP** (Main Directorate of Special Programs of the President of the Russian Federation)
+  - http://www.gusp.gov.ru/
+  - Главное управление специальных программ Президента Российской Федерации
+  - Federal agency for mobilization training and mobilization
+
+- **Special Communications Service of Russia**
+  - Служба специальной связи и информации
+  - Special communications, part of the Federal Protective Service (FSO)
 
 ### Historical (Soviet)
 - **KGB** (Committee for State Security) - 1954-1991
@@ -2488,6 +3624,14 @@
 
 ---
 
+## San Marino
+
+- **FIA** (Financial Intelligence Agency)
+  - http://www.aif.sm/site/en/home.html
+  - Financial intelligence unit; Egmont Group member
+
+---
+
 ## Saudi Arabia
 
 - **General Intelligence Presidency** (GIP)
@@ -2501,6 +3645,18 @@
 
 - **Royal Guard Intelligence**
   - Protection and intelligence for royal family
+
+- **CPSA** (Council of Political and Security Affairs)
+  - مجلس الشؤون السياسية والأمنية
+  - Political and security affairs council
+
+- **Armed Forces Intelligence and Security Commission**
+  - هيئة استخبارات وأمن القوات المسلحة
+  - Military intelligence and security, Ministry of Defense
+
+- **NCSC** (National Cyber Security Commission)
+  - الهيئة الوطنية للأمن السيبراني
+  - Cyber security
 
 ---
 
@@ -2544,6 +3700,43 @@
   - https://www.bia.gov.rs
   - Intelligence and security
 
+- **VOA** (Military Intelligence Agency)
+  - Војнообавештајна агенција
+  - Military intelligence
+
+- **VBA** (Military Security Agency)
+  - Војнобезбедносна агенција
+  - Military security
+
+---
+
+## Seychelles
+
+- **SIS** (Seychelles Intelligence Service)
+  - Autonomous, independent body set up by the Seychelles Intelligence Service Act 2018 to coordinate and regulate intelligence and preserve the security of Seychelles
+  - Led by a Director-General; the same Act set up a National Security Council
+
+- **Seychelles FIU** (Seychelles Financial Intelligence Unit)
+  - http://www.seychellesfiu.sc/
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Sierra Leone
+
+- **ONS** (Office of National Security)
+  - National security office led by a National Coordinator; head office in Freetown
+
+- **CISU** (Central Intelligence and Security Unit)
+  - Intelligence service led by a Director General
+
+- **Integrated Intelligence Services** (Sierra Leone Police)
+  - Police intelligence directorate, led by an Assistant Inspector General
+
+- **FIA** (Financial Intelligence Unit Sierra Leone)
+  - https://fiu.gov.sl/
+  - Financial intelligence unit; Egmont Group member
+
 ---
 
 ## Singapore
@@ -2568,6 +3761,29 @@
 - **SIS** (Slovak Information Service)
   - https://www.sis.gov.sk
   - Intelligence operations
+
+- **Military Intelligence**
+  - Vojenské spravodajstvo
+  - Military intelligence
+
+- **NBÚ** (National Security Bureau)
+  - Národný bezpečnostný úrad
+
+---
+
+## Slovenia
+
+- **SOVA** (Slovenian Intelligence and Security Agency)
+  - Slovenska Obveščevalno-Varnostna Agencija
+  - Intelligence and security
+
+- **OVS** (Intelligence and Security Service of the Slovenian Ministry of Defence)
+  - Obveščevalno Varnostna Služba
+  - Defence intelligence and security
+
+- **GŠSV-J2** (General Staff of the Slovenian Armed Forces, Section for Intelligence Matters J2)
+  - General štab SV, Sektor za obveščevalne zadeve J2
+  - Military intelligence
 
 ---
 
@@ -2644,6 +3860,9 @@
   - https://www.saps.gov.za
   - Police intelligence and investigations
 
+- **SANDF-ID** (South African National Defence Force Intelligence Division)
+  - Military intelligence
+
 ---
 
 ## South Korea
@@ -2654,6 +3873,43 @@
 
 - **DIA** (Defense Intelligence Agency)
   - Military intelligence
+
+- **DIC** (Defence Intelligence Command)
+  - Foreign military intelligence, under the Defense Intelligence Agency
+
+- **777th Command**
+  - Signals and cyber intelligence, under the Defense Intelligence Agency
+
+- **DCH** (Defense Counterintelligence Headquarters)
+  - Military counterintelligence
+
+- **DSSG** (Defense Security Support Group)
+  - Security and security screening
+
+- **Defense Investigation Headquarters**
+  - Ministry of National Defense
+
+- **Security Intelligence Bureau** (Korean National Police Agency)
+  - Public safety intelligence
+
+- **NOI** (National Office of Investigation)
+  - Korean National Police Agency
+
+- **SIB** (Security Investigation Bureau)
+  - Counterintelligence and counter-terrorism, National Office of Investigation
+
+---
+
+## South Sudan
+
+- **NSS** (National Security Services)
+  - National security and intelligence service
+
+- **ISB** (Internal Security Bureau)
+  - Internal security and intelligence bureau
+
+- **GIB** (General Intelligence Bureau)
+  - General intelligence bureau
 
 ---
 
@@ -2672,6 +3928,30 @@
 - **CITCO** (Technical Intelligence Centre against Organized Crime)
   - Technical intelligence against organized crime
 
+- **DSN** (Department of National Security)
+  - Office of the Prime Minister
+
+- **CCN** (National Cryptologic Center)
+  - Part of the CNI
+
+- **CIFAS** (Armed Forces Intelligence Center)
+  - Military intelligence, Spanish Armed Forces
+
+- **MCCE** (Joint Cyberspace Command)
+  - Spanish Armed Forces
+
+- **BIT** (Technological Research Brigade)
+  - National Police Corps
+
+- **CGI** (General Commissariat of Information)
+  - National Police Corps
+
+- **CGPJ** (General Commissariat of Judiciary Police)
+  - National Police Corps
+
+- **Civil Guard Information Service**
+  - Information service of the Civil Guard
+
 ---
 
 ## Sri Lanka
@@ -2679,12 +3959,62 @@
 - **SIS** (State Intelligence Service)
   - Intelligence operations
 
+- **Special Branch**
+  - Sri Lanka Police
+
+- **TID** (Terrorist Investigation Division)
+  - Sri Lanka Police
+
+- **CID** (Criminal Investigation Department)
+  - Sri Lanka Police
+
+- **FCID** (Financial Crimes Investigation Division)
+  - Sri Lanka Police
+
+- **Directorate of Military Intelligence**
+  - Sri Lanka Army
+
+- **Military Intelligence Corps**
+  - Sri Lanka Army
+
+- **Department of Naval Intelligence**
+  - Sri Lanka Navy
+
+- **Directorate of Air Intelligence**
+  - Sri Lanka Air Force
+
+- **FIU** (Financial Intelligence Unit)
+  - Central Bank of Sri Lanka
+
 ---
 
 ## Sudan
 
 - **NISS** (National Intelligence and Security Service)
   - Intelligence operations
+
+- **GIS** (General Intelligence Service)
+  - Created in July 2019 from the former NISS; replaced NISS
+
+---
+
+## Suriname
+
+- **DNV** (Directorate of National Security)
+  - Directoraat Nationale Veiligheid
+  - Suriname's security service, under the Cabinet of the President; formed around 2016/2017 by merging the BNV and the CIVD
+
+- **CIVD** (Central Intelligence and Security Service)
+  - Centrale Inlichtingen en Veiligheidsdienst
+  - Historical: merged into the DNV around 2016/2017
+
+- **BNV** (National Security Bureau)
+  - Bureau Nationale Veiligheid
+  - Historical: merged into the DNV around 2016/2017
+
+- **FIU-Suriname** (Financial Intelligence Unit Suriname)
+  - https://www.fiusuriname.org/
+  - Financial intelligence unit; Egmont Group member
 
 ---
 
@@ -2698,6 +4028,14 @@
   - https://www.fra.se
   - SIGINT
 
+- **MUST** (Swedish Military Intelligence and Security Service)
+  - Militära underrättelse- och säkerhetstjänsten
+  - Military intelligence and security
+
+- **KSI** (Office for Special Acquisition)
+  - Kontoret för särskild inhämtning
+  - Part of MUST
+
 ---
 
 ## Switzerland
@@ -2705,6 +4043,10 @@
 - **NDB/FIS** (Federal Intelligence Service)
   - https://www.fedpol.admin.ch/fedpol/en/home/sicherheit/nachrichtendienst.html
   - Intelligence operations
+
+- **MND** (Military Intelligence Service)
+  - Militärischer Nachrichtendienst
+  - Military intelligence, Swiss Armed Forces
 
 ---
 
@@ -2718,6 +4060,10 @@
 
 - **Political Security Directorate**
   - Internal surveillance
+
+- **GIS** (General Intelligence Service)
+  - National intelligence agency, established on 26 December 2024 by the transitional government
+  - Replaced the General Intelligence Directorate (GID)
 
 ---
 
@@ -2733,6 +4079,15 @@
 
 - **MND Intelligence Bureau**
   - Military intelligence
+
+- **NSC** (National Security Council)
+  - National security council; the NSB sits under it
+
+- **NPA** (National Police Agency)
+  - Ministry of the Interior
+
+- **ROCMP** (Military Police Command)
+  - Ministry of Defense
 
 ---
 
@@ -2763,6 +4118,12 @@
 - **TIS** (Tanzania Intelligence and Security Service)
   - Intelligence operations
 
+- **PCCB** (Prevention and Combating of Corruption Bureau)
+  - Anti-corruption body
+
+- **FIU** (Financial Intelligence Unit)
+  - Financial intelligence
+
 ---
 
 ## Thailand
@@ -2778,6 +4139,89 @@
 - **Special Branch Police**
   - Political intelligence
   - Counter-terrorism and security operations
+
+- **News Division**
+  - Ministry of Foreign Affairs
+
+- **ISAB** (Internal Security Affairs Bureau)
+  - Department of Provincial Administration, Ministry of Interior
+
+- **DSI** (Department of Special Investigation)
+  - Ministry of Justice
+
+- **BI** (Bureau of Intelligence)
+  - Department of Special Investigation
+
+- **ONCB** (Office of the Narcotics Control Board)
+  - Ministry of Justice
+
+- **IB** (Intelligence Bureau)
+  - Office of the Narcotics Control Board
+
+- **AFSC** (Armed Forces Security Center)
+  - Ministry of Defence
+
+- **AMIC** (Army Military Intelligence Command)
+  - Ministry of Defence
+
+- **DBA** (Department of Border Affairs)
+  - Ministry of Defence
+
+- **DJI** (Directorate of Joint Intelligence)
+  - Ministry of Defence
+
+- **DINTRTA** (Directorate of Intelligence, Royal Thai Army)
+  - Army intelligence
+
+- **INTELLRTAF** (Directorate of Intelligence, Royal Thai Air Force)
+  - Air force intelligence
+
+- **NID** (Naval Intelligence Department)
+  - Naval intelligence
+
+- **AMLO** (Anti-Money Laundering Office)
+  - Office of the Prime Minister
+
+- **FID** (Financial Intelligence Division)
+  - Anti-Money Laundering Office
+
+- **NIA** (National Intelligence Agency)
+  - Office of the Prime Minister
+
+- **Narcotics Intelligence Division**
+  - Royal Thai Police
+
+---
+
+## Timor-Leste
+
+- **SNIE** (National Strategic Intelligence Service)
+  - Serviço Nacional de Inteligência Estratégicas; until 2025 the Serviço Nacional de Inteligência (SNI)
+  - National intelligence service with internal and external information departments; its powers end at the country's borders
+
+- **SIP** (Police Information Service)
+  - Serviço de Informações de Polícia
+  - Intelligence service of the National Police (PNTL), based on the 2008 law on the national intelligence system
+
+- **SIM** (Military Information System)
+  - Sistema de Informações Militares
+  - Military intelligence; one of the country's three intelligence services
+
+- **UIF Timor-Leste** (Financial Information Unit)
+  - Financial intelligence unit; Egmont Group member
+
+---
+
+## Togo
+
+- **ANR** (National Intelligence Agency)
+  - Agence nationale des renseignements
+  - Intelligence service under the Presidency: foreign intelligence, counter-espionage, counter-terrorism and surveillance
+
+- **CENTIF-Togo** (National Financial Information Processing Unit of Togo)
+  - http://centif.tg/
+  - Cellule nationale de traitement des informations financières du Togo
+  - Financial intelligence unit; Egmont Group member
 
 ---
 
@@ -2836,6 +4280,9 @@
   - Border security and customs intelligence
   - Maritime smuggling interdiction
 
+- **Organised Crime and Intelligence Unit**
+  - Trinidad and Tobago Police Service
+
 ---
 
 ## Tunisia
@@ -2850,6 +4297,34 @@
 - **MIT** (National Intelligence Organization)
   - https://www.mit.gov.tr
   - Intelligence and security
+
+- **Department of Smuggling, Intelligence, Operations and Information Collection**
+  - Intelligence coordination, Ministry of the Interior
+
+- **Police Intelligence Directorate**
+  - Emniyet Genel Müdürlüğü İstihbarat Başkanlığı
+  - Intelligence directorate of the General Directorate of Security
+
+- **TEM** (Anti-Terrorism Department)
+  - Terörle Mücadele Dairesi Başkanlığı
+  - Anti-terrorism department of the General Directorate of Security
+
+- **Gendarmerie Intelligence Directorate**
+  - Jandarma İstihbarat Başkanlığı
+  - Intelligence directorate of the Gendarmerie General Command
+
+- **General Staff Intelligence Directorate**
+  - Genelkurmay İstihbarat Başkanlığı
+  - Military intelligence
+
+- **Army Intelligence Department**
+  - Military intelligence
+
+- **Navy Intelligence Department**
+  - Military intelligence
+
+- **Air Force Intelligence Department**
+  - Military intelligence
 
 ---
 
@@ -2895,6 +4370,14 @@
   - https://gur.gov.ua
   - Military intelligence
 
+- **SZRU** (Foreign Intelligence Service)
+  - Sluzhba Zovnishnioyi Rozvidky Ukrayiny
+  - Foreign intelligence
+
+- **DBR** (State Bureau of Investigation)
+  - Derzhavne Biuro Rozsliduvan
+  - State investigations
+
 ---
 
 ## United Arab Emirates
@@ -2910,6 +4393,9 @@
 
 - **Dubai State Security**
   - Dubai-specific intelligence operations
+
+- **SIA** (Signals Intelligence Agency)
+  - Signals intelligence; formerly NESA
 
 ---
 
@@ -2936,6 +4422,21 @@
 
 - **Special Branch** (Now part of Counter Terrorism Command)
   - Metropolitan Police intelligence
+
+- **OSCT** (Office for Security and Counter-Terrorism)
+  - Counter-terrorism and protecting critical national infrastructure
+
+- **NDEDIU** (National Domestic Extremism and Disorder Intelligence Unit)
+  - Domestic counter-extremism and public disorder intelligence gathering and analysis
+
+- **NBIS** (National Ballistics Intelligence Service)
+  - Illegal firearms intelligence analysis
+
+- **NFIB** (National Fraud Intelligence Bureau)
+  - Economic crime intelligence gathering and analysis
+
+- **NCA** (National Crime Agency)
+  - Organised crime intelligence gathering and analysis
 
 ### Historical
 - **SOE** (Special Operations Executive) - 1940-1946, wartime sabotage
@@ -3054,6 +4555,15 @@
   - https://www.uscg.mil/Our-Organization/Intelligence
   - Maritime intelligence
 
+- **MIC** (Military Intelligence Corps)
+  - Army intelligence corps, Department of Defense
+
+- **16 AF** (Sixteenth Air Force)
+  - Air Force, Department of Defense
+
+- **DEL 18** (Space Delta 18)
+  - Space Force, Department of Defense
+
 ### Military Cyber Operations
 - **USCYBERCOM** (US Cyber Command)
   - Military cyberspace operations
@@ -3110,6 +4620,9 @@
 - **DEA Special Operations Division**
   - https://www.dea.gov
   - Interagency intelligence sharing
+
+- **ONSI** (DEA Office of National Security Intelligence)
+  - Drug Enforcement Administration's national security intelligence office, Department of Justice
 
 ### Law Enforcement Intelligence
 - **ATF** (Bureau of Alcohol, Tobacco, Firearms and Explosives)
@@ -3190,6 +4703,22 @@
 
 ---
 
+## Uruguay
+
+- **SNIE** (National State Intelligence System)
+  - Sistema Nacional de Inteligencia de Estado
+  - National intelligence system
+
+- **SIEE** (State Secretariat of Strategic Intelligence)
+  - Secretaría de Inteligencia Estratégica de Estado
+  - Strategic intelligence, part of the SNIE
+
+- **DNII** (National Directorate of Information and Intelligence)
+  - Dirección Nacional de Información e Inteligencia
+  - National Police of Uruguay
+
+---
+
 ## Uzbekistan
 
 - **SNB** (State Security Service)
@@ -3221,10 +4750,31 @@
 
 ---
 
+## Vatican City
+
+- **Gendarmerie Corps of Vatican City State**
+  - https://www.vaticanstate.va/en/directorates/directorate-security/gendarmerie-corps.html
+  - Corpo della Gendarmeria dello Stato della Città del Vaticano
+  - Police and security force of Vatican City; houses the Interpol National Central Bureau, which collects and shares information on crime and security
+
+- **ASIF** (Supervisory and Financial Information Authority)
+  - http://www.asif.va/ENG/Home.aspx
+  - Autorità di Supervisione e Informazione Finanziaria
+  - Financial intelligence and anti-money-laundering supervision for the Holy See and Vatican City State; Egmont Group member
+
+- **Sodalitium Pianum** (La Sapinière)
+  - Historical: unofficial network organized by Monsignor Umberto Benigni after 1907 to report on suspected Modernists; it used espionage methods and was disbanded in 1921
+
+---
+
 ## Venezuela
 
 - **SEBIN** (Bolivarian National Intelligence Service)
   - Intelligence and internal security
+
+- **DGCIM** (Directorate General of Military Counterintelligence)
+  - Dirección General de Contrainteligencia Militar
+  - Military counterintelligence
 
 ---
 
@@ -3245,6 +4795,30 @@
   - Military intelligence and reconnaissance
   - Defense intelligence operations
 
+- **TC2** (General Department of Defence Intelligence / General Department II)
+  - Tổng cục Tình báo Quốc phòng / Tổng cục II
+  - Defence intelligence, Ministry of National Defence
+
+- **B01** (Department of Information Processing and Intelligence Support)
+  - Cục Xử lý tin và hỗ trợ tình báo
+  - Ministry of Public Security
+
+- **B02** (Asia Intelligence Bureau)
+  - Cục Tình báo châu Á
+  - Ministry of Public Security
+
+- **B03** (US, Europe, Africa Intelligence Service)
+  - Cục Tình báo Mỹ - Âu - Phi
+  - Ministry of Public Security
+
+- **B04** (Bureau of Secret Intelligence)
+  - Cục Tình báo phương thức mật
+  - Ministry of Public Security
+
+- **B05** (Bureau of Economic, Scientific, Technical and Environmental Intelligence)
+  - Cục Tình báo kinh tế, khoa học, kỹ thuật và môi trường
+  - Ministry of Public Security
+
 ---
 
 ## Yemen
@@ -3254,6 +4828,10 @@
 
 - **PSO** (Political Security Organization)
   - Internal security (historical)
+
+- **Central State Security Agency**
+  - Primary intelligence agency of the internationally recognized government
+  - Formed in 2024 by merging the government's earlier intelligence agencies
 
 ---
 
@@ -3356,6 +4934,21 @@ Also known as the **SIGINT Seniors Europe** forum, coordinating signals intellig
 - **NATO Intelligence**
   - https://www.nato.int
   - Alliance intelligence sharing
+
+- **EU INTCEN** (European Union Intelligence Centre)
+  - European Union intelligence centre
+
+- **CTG** (Counter Terrorism Group)
+  - Counter-terrorism group, listed under the European Union
+
+- **EUMS** (European Union Military Staff)
+  - European Union body
+
+- **EU SatCen** (European Union Satellite Centre)
+  - European Union body
+
+- **RATS** (Regional Anti-Terrorist Structure)
+  - Anti-terrorism body of the Shanghai Cooperation Organisation
 
 ---
 
@@ -3833,12 +5426,14 @@ This list contains publicly known intelligence and surveillance agencies. Inform
 - Public records
 
 - News reports and investigations
+- Wikipedia's [List of intelligence agencies](https://en.wikipedia.org/wiki/List_of_intelligence_agencies) (entries added on 2026-12-11)
+- The [Egmont Group](https://egmontgroup.org/members-by-region/) member list, for financial intelligence units (entries added on 2026-12-11; one source for each in [docs/added-2026-12-11-sources.tsv](docs/added-2026-12-11-sources.tsv))
 
 All information provided here is publicly available and unclassified.
 
 ---
 
-*Last updated: 2025-11-10*
+*Last updated: 2026-12-11*
 *Repository maintained for educational and research purposes*
 
 ---
